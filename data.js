@@ -245,7 +245,7 @@ const days=[
   "q": [
    [
     [
-     "<ruby>予約<rt>よやく</rt></ruby><ruby>表<rt>ひょう</rt></ruby>には「<ruby>田中様<rt>たなかさま</rt></ruby>、3<ruby>名<rt>めい</rt></ruby>、<ruby>朝食<rt>ちょうしょく</rt></ruby><ruby>付き<rt>つき</rt></ruby>」とあります。<ruby>田中様<rt>たなかさま</rt></ruby>は「4<ruby>人<rt>にん</rt></ruby>です」と<ruby>言い<rt>いい</rt></ruby>ました。<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>渡す<rt>わたす</rt></ruby><ruby>前<rt>まえ</rt></ruby>にどうしますか。",
+     "<ruby>予約<rt>よやく</rt></ruby><ruby>表<rt>ひょう</rt></ruby>には「<ruby>田中様<rt>たなかさま</rt></ruby>、3<ruby>名<rt>めい</rt></ruby>、<ruby>朝食<rt>ちょうしょく</rt></ruby><ruby>付き<rt>つき</rt></ruby>」とあります。<ruby>田中様<rt>たなかさま</rt></ruby>は「<ruby>4人<rt>よにん</rt></ruby>です」と<ruby>言い<rt>いい</rt></ruby>ました。<ruby>鍵<rt>かぎ</rt></ruby>を<ruby>渡す<rt>わたす</rt></ruby><ruby>前<rt>まえ</rt></ruby>にどうしますか。",
      "The booking lists Tanaka, three people with breakfast. Four arrive. What should you do before handing over a key?"
     ],
     [
@@ -333,19 +333,19 @@ const days=[
    ],
    [
     [
-     "<ruby>案内<rt>あんない</rt></ruby>には「チェックイン1<ruby>5時<rt>ごじ</rt></ruby>、チェックアウト<ruby>翌日<rt>よくじつ</rt></ruby>10<ruby>時<rt>とき</rt></ruby>」とあります。<ruby>通常<rt>つうじょう</rt></ruby>、<ruby>何<rt>なん</rt></ruby><ruby>時<rt>とき</rt></ruby>から<ruby>部屋<rt>へや</rt></ruby>を<ruby>使え<rt>つかえ</rt></ruby>ますか。",
+     "<ruby>案内<rt>あんない</rt></ruby>には「チェックイン<ruby>15時<rt>じゅうごじ</rt></ruby>、チェックアウト<ruby>翌日<rt>よくじつ</rt></ruby><ruby>10時<rt>じゅうじ</rt></ruby>」とあります。<ruby>通常<rt>つうじょう</rt></ruby>、<ruby>何時<rt>なんじ</rt></ruby>から<ruby>部屋<rt>へや</rt></ruby>を<ruby>使え<rt>つかえ</rt></ruby>ますか。",
      "The notice says check-in 15:00 and checkout 10:00 next day. When does normal room access start?"
     ],
     [
-     "<ruby>午<rt>うま</rt></ruby><ruby>後<rt>あと</rt></ruby>3<ruby>時<rt>とき</rt></ruby>",
+     "<ruby>午後<rt>ごご</rt></ruby><ruby>3時<rt>さんじ</rt></ruby>",
      "3 pm"
     ],
     [
-     "<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>とき</rt></ruby>",
+     "<ruby>午前<rt>ごぜん</rt></ruby><ruby>10時<rt>じゅうじ</rt></ruby>",
      "10 am"
     ],
     [
-     "<ruby>午<rt>うま</rt></ruby><ruby>後<rt>あと</rt></ruby><ruby>5時<rt>ごじ</rt></ruby>",
+     "<ruby>午後<rt>ごご</rt></ruby><ruby>5時<rt>ごじ</rt></ruby>",
      "5 pm"
     ],
     [
@@ -363,7 +363,7 @@ const days=[
      "May I please have the booking name again?"
     ],
     [
-     "<ruby>名前<rt>なまえ</rt></ruby>、もう<ruby>一<rt>いち</rt></ruby><ruby>回<rt>かい</rt></ruby>",
+     "<ruby>名前<rt>なまえ</rt></ruby>、もう<ruby>一回<rt>いっかい</rt></ruby>",
      "Name again"
     ],
     [
@@ -709,7 +709,7 @@ const days=[
    ],
    [
     [
-     "<ruby>合計<rt>ごうけい</rt></ruby>7600<ruby>円<rt>えん</rt></ruby>です。<ruby>一<rt>いち</rt></ruby><ruby>万<rt>まん</rt></ruby><ruby>円<rt>えん</rt></ruby><ruby>札<rt>さつ</rt></ruby>を<ruby>受け取り<rt>うけとり</rt></ruby>ました。お<ruby>釣り<rt>つり</rt></ruby>はいくらですか。",
+     "<ruby>合計<rt>ごうけい</rt></ruby>7600<ruby>円<rt>えん</rt></ruby>です。<ruby>一万円札<rt>いちまんえんさつ</rt></ruby>を<ruby>受け取り<rt>うけとり</rt></ruby>ました。お<ruby>釣り<rt>つり</rt></ruby>はいくらですか。",
      "The bill is ¥7,600. You receive ¥10,000. What is the change?"
     ],
     [
@@ -1132,7 +1132,7 @@ const days=[
   "q": [
    [
     [
-     "<ruby>公式<rt>こうしき</rt></ruby>サイトには「<ruby>送迎<rt>そうげい</rt></ruby>は<ruby>午<rt>うま</rt></ruby><ruby>後<rt>あと</rt></ruby><ruby>5時<rt>ごじ</rt></ruby>」とありますが、<ruby>今月<rt>こんげつ</rt></ruby>から<ruby>午<rt>うま</rt></ruby><ruby>後<rt>あと</rt></ruby><ruby>4時<rt>よじ</rt></ruby>に<ruby>変わり<rt>かわり</rt></ruby>ました。まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
+     "<ruby>公式<rt>こうしき</rt></ruby>サイトには「<ruby>送迎<rt>そうげい</rt></ruby>は<ruby>午後<rt>ごご</rt></ruby><ruby>5時<rt>ごじ</rt></ruby>」とありますが、<ruby>今月<rt>こんげつ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby><ruby>4時<rt>よじ</rt></ruby>に<ruby>変わり<rt>かわり</rt></ruby>ました。まず<ruby>何を<rt>なにを</rt></ruby>しますか。",
      "The website says the shuttle runs at 5 pm. It changed to 4 pm this month. What comes first?"
     ],
     [
@@ -1542,7 +1542,7 @@ const days=[
      "Go ahead and wait there"
     ],
     [
-     "<ruby>後<rt>あと</rt></ruby>ろから<ruby>急が<rt>いそが</rt></ruby>せる",
+     "<ruby>後ろ<rt>うしろ</rt></ruby>から<ruby>急が<rt>いそが</rt></ruby>せる",
      "Hurry them from behind"
     ],
     [
@@ -1568,7 +1568,7 @@ const days=[
      "Come, polite"
     ],
     [
-     "<ruby>尊敬<rt>そんけい</rt></ruby><ruby>語<rt>ご</rt></ruby>は<ruby>相手<rt>あいて</rt></ruby>の<ruby>動作<rt>どうさ</rt></ruby>に<ruby>使い<rt>つかい</rt></ruby>ます。<ruby>自分<rt>じぶん</rt></ruby>の<ruby>動作<rt>どうさ</rt></ruby>には<ruby>謙譲<rt>けんじょう</rt></ruby><ruby>語<rt>ご</rt></ruby>、<ruby>文<rt>ぶん</rt></ruby>の<ruby>最<rt>さい</rt></ruby><ruby>後<rt>あと</rt></ruby>には<ruby>丁寧<rt>ていねい</rt></ruby><ruby>語<rt>ご</rt></ruby>の「です」「ます」を<ruby>使え<rt>つかえ</rt></ruby>ます。",
+     "<ruby>尊敬<rt>そんけい</rt></ruby><ruby>語<rt>ご</rt></ruby>は<ruby>相手<rt>あいて</rt></ruby>の<ruby>動作<rt>どうさ</rt></ruby>に<ruby>使い<rt>つかい</rt></ruby>ます。<ruby>自分<rt>じぶん</rt></ruby>の<ruby>動作<rt>どうさ</rt></ruby>には<ruby>謙譲<rt>けんじょう</rt></ruby><ruby>語<rt>ご</rt></ruby>、<ruby>文<rt>ぶん</rt></ruby>の<ruby>最後<rt>さいご</rt></ruby>には<ruby>丁寧<rt>ていねい</rt></ruby><ruby>語<rt>ご</rt></ruby>の「です」「ます」を<ruby>使え<rt>つかえ</rt></ruby>ます。",
      "Use respectful forms for others, humble forms for yourself and polite endings such as desu and masu."
     ]
    ],
@@ -1596,7 +1596,7 @@ const days=[
    ],
    [
     [
-     "<ruby>車いす<rt>くるまいす</rt></ruby>の<ruby>お客様<rt>おきゃくさま</rt></ruby>と<ruby>話す<rt>はなす</rt></ruby><ruby>時<rt>とき</rt></ruby>、<ruby>何<rt>なん</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけますか。",
+     "<ruby>車いす<rt>くるまいす</rt></ruby>の<ruby>お客様<rt>おきゃくさま</rt></ruby>と<ruby>話す<rt>はなす</rt></ruby><ruby>時<rt>とき</rt></ruby>、<ruby>何に<rt>なにに</rt></ruby><ruby>気<rt>き</rt></ruby>をつけますか。",
      "How should you talk with a wheelchair user?"
     ],
     [
@@ -1630,7 +1630,7 @@ const days=[
      "Suddenly pull their arm"
     ],
     [
-     "<ruby>後<rt>あと</rt></ruby>ろから<ruby>押す<rt>おす</rt></ruby>",
+     "<ruby>後ろ<rt>うしろ</rt></ruby>から<ruby>押す<rt>おす</rt></ruby>",
      "Push from behind"
     ],
     [
@@ -1648,7 +1648,7 @@ const days=[
      "Use writing or signing as preferred"
     ],
     [
-     "<ruby>後<rt>あと</rt></ruby>ろから<ruby>大声<rt>おおごえ</rt></ruby>で<ruby>話す<rt>はなす</rt></ruby>",
+     "<ruby>後ろ<rt>うしろ</rt></ruby>から<ruby>大声<rt>おおごえ</rt></ruby>で<ruby>話す<rt>はなす</rt></ruby>",
      "Shout from behind"
     ],
     [
@@ -1743,7 +1743,7 @@ const days=[
      "Promise a full refund immediately"
     ],
     [
-     "<ruby>最<rt>さい</rt></ruby><ruby>後<rt>あと</rt></ruby>まで<ruby>聞き<rt>きき</rt></ruby>、<ruby>事実<rt>じじつ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して<ruby>上司<rt>じょうし</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>します。<ruby>自分<rt>じぶん</rt></ruby>だけで<ruby>決め<rt>きめ</rt></ruby>ません。",
+     "<ruby>最後<rt>さいご</rt></ruby>まで<ruby>聞き<rt>きき</rt></ruby>、<ruby>事実<rt>じじつ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して<ruby>上司<rt>じょうし</rt></ruby>に<ruby>報告<rt>ほうこく</rt></ruby>します。<ruby>自分<rt>じぶん</rt></ruby>だけで<ruby>決め<rt>きめ</rt></ruby>ません。",
      "Listen fully, check the facts and report to a supervisor before making decisions."
     ]
    ],
@@ -1809,7 +1809,7 @@ const days=[
      "Before hearing the request"
     ],
     [
-     "<ruby>最<rt>さい</rt></ruby><ruby>後<rt>あと</rt></ruby>まで<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>し、<ruby>静か<rt>しずか</rt></ruby>に<ruby>受話器<rt>じゅわき</rt></ruby>を<ruby>置き<rt>おき</rt></ruby>ます。",
+     "<ruby>最後<rt>さいご</rt></ruby>まで<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>し、<ruby>静か<rt>しずか</rt></ruby>に<ruby>受話器<rt>じゅわき</rt></ruby>を<ruby>置き<rt>おき</rt></ruby>ます。",
      "Stay courteous to the end and replace the handset gently."
     ]
    ],
@@ -1845,7 +1845,7 @@ const days=[
      "Make excuses immediately"
     ],
     [
-     "<ruby>最<rt>さい</rt></ruby><ruby>後<rt>あと</rt></ruby>まで<ruby>聞く<rt>きく</rt></ruby>",
+     "<ruby>最後<rt>さいご</rt></ruby>まで<ruby>聞く<rt>きく</rt></ruby>",
      "Listen fully"
     ],
     [
@@ -2028,11 +2028,11 @@ const days=[
      "Welcome drink"
     ],
     [
-     "<ruby>食<rt>しょく</rt></ruby><ruby>後<rt>あと</rt></ruby>のコーヒー",
+     "<ruby>食後<rt>しょくご</rt></ruby>のコーヒー",
      "After-dinner coffee"
     ],
     [
-     "メインの<ruby>前<rt>まえ</rt></ruby><ruby>後<rt>あと</rt></ruby>も<ruby>料理<rt>りょうり</rt></ruby>の<ruby>順番<rt>じゅんばん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して<ruby>配膳<rt>はいぜん</rt></ruby>します。",
+     "メインの<ruby>前後<rt>ぜんご</rt></ruby>も<ruby>料理<rt>りょうり</rt></ruby>の<ruby>順番<rt>じゅんばん</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>して<ruby>配膳<rt>はいぜん</rt></ruby>します。",
      "Check the serving sequence before and after the main course."
     ]
    ]
@@ -2414,11 +2414,11 @@ const days=[
      "Overeating"
     ],
     [
-     "<ruby>時<rt>とき</rt></ruby><ruby>差<rt>さ</rt></ruby>ぼけ",
+     "<ruby>時差<rt>じさ</rt></ruby>ぼけ",
      "Jet lag"
     ],
     [
-     "<ruby>命<rt>いのち</rt></ruby>に<ruby>関わる<rt>かかわる</rt></ruby>ことがあります。<ruby>緊急<rt>きんきゅう</rt></ruby><ruby>時<rt>とき</rt></ruby>はすぐ119<ruby>番<rt>ばん</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>し、<ruby>施設<rt>しせつ</rt></ruby>の<ruby>手順<rt>てじゅん</rt></ruby>に<ruby>従い<rt>したがい</rt></ruby>ます。",
+     "<ruby>命<rt>いのち</rt></ruby>に<ruby>関わる<rt>かかわる</rt></ruby>ことがあります。<ruby>緊急時<rt>きんきゅうじ</rt></ruby>はすぐ119<ruby>番<rt>ばん</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>し、<ruby>施設<rt>しせつ</rt></ruby>の<ruby>手順<rt>てじゅん</rt></ruby>に<ruby>従い<rt>したがい</rt></ruby>ます。",
      "It can be life-threatening. In emergencies call 119 immediately and follow facility procedures."
     ]
    ]
@@ -3222,7 +3222,7 @@ const days=[
    ],
    [
     [
-     "<ruby>火災<rt>かさい</rt></ruby><ruby>時<rt>とき</rt></ruby>、119<ruby>番<rt>ばん</rt></ruby>に<ruby>伝える<rt>つたえる</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>はどれですか。",
+     "<ruby>火災時<rt>かさいじ</rt></ruby>、119<ruby>番<rt>ばん</rt></ruby>に<ruby>伝える<rt>つたえる</rt></ruby><ruby>情報<rt>じょうほう</rt></ruby>はどれですか。",
      "What should you tell 119 about a fire?"
     ],
     [
