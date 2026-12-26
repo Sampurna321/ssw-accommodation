@@ -48,3 +48,11 @@ The supplied December 2024 宿泊分野 学習用テキスト stays outside this
 ## Maintenance
 
 Read AGENTS.md and HANDOFF.md before editing. Serve with `python -m http.server`. No runtime dependencies. Use `python build.py` after content changes and commit data.js. `app.js`, `style.css`, `furigana.py`, `test.js`, `verify.py`, `readings.txt` and `sw.js` are the same files as in the warehouse course (`倉庫/1号`). After changing one, copy it there and test both. Course settings are in `site.js`. See memory-bank/techContext.md for test and deployment commands.
+
+## Design rules
+
+- Colours are variables at the top of `style.css`, with a dark set under `[data-theme="dark"]`. Use `--mark` for coloured text and borders, and `--line` only behind white text. `verify.py` checks the contrast in both modes.
+- Dark mode follows the device. The moon button saves a choice in `machi-theme`, shared with the home page and the other courses.
+- Daily goal: 10 answers or flashcards. The week shows study days. Missing a day has no penalty.
+- After an answer the page stays at the question, and the result opens in a panel at the bottom.
+- Movement is short, plays once, and is off for people who prefer less motion.

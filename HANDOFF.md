@@ -58,3 +58,13 @@ A fresh agent reviewed both courses. Fixed and published on 2026-12-27:
 - Question positions and right answers did not change. node test.js and python verify.py pass and now check these points.
 
 Not done: a check by a Japanese teacher, a real phone, and a real screen reader.
+
+## Design update: phone space, dark mode, daily goal • 2026-12-27
+
+Published on 2026-12-27 after the user approved. Shared with 倉庫/1号, and ホーム has the same dark mode.
+
+- One slim top bar on phones that leaves while reading, a small lesson title, and a result panel that keeps the question visible.
+- Dark mode, a daily goal with a week view, a quieter mock exam block on the study plan (the exams are one tap further), short animations.
+- Design rules are in README.md. node test.js and python verify.py pass.
+
+Next step: try it on a real iPhone and Android phone. A Japanese instructor should still review wording.

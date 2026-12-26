@@ -10,3 +10,5 @@ Home page link (2026-12-27): published together with the ホーム site. See HAN
 2026-12-27: Added listening, spaced review, weak days, exam readiness and offline use. Checked all questions and furigana against the textbook. Tests pass. Published.
 
 2026-12-27: Fixed the findings of an independent review. See the end of HANDOFF.md. Published.
+
+2026-12-27: Design update (phone space, dark mode, daily goal, answer panel, motion). Tests pass. Published.
