@@ -36,3 +36,25 @@ Done and published on 2026-12-27 after the user approved. Ask the user before pu
 - node test.js and python verify.py pass.
 
 Next step: a Japanese instructor should review wording and readings.
+
+## Listening, review and checked readings • 2026-12-27
+
+Published on 2026-12-27 after the user approved. Ask the user before pushing later changes.
+
+- New in the shared app.js: listening, Today's review, returning mistakes and words, weak days, exam readiness, offline use (sw.js, manifest.json). See README.md.
+- Furigana was compared with the readings printed in the textbooks, and the rest was read through. About 40 readings were corrected, such as 時計, 今後, 記念日 and 冷凍庫. readings.txt is now the same file in both courses.
+- All questions were read against the textbook. No wrong answers were found. Question IDs are unchanged.
+- node test.js and python verify.py pass.
+
+Next step: a Japanese instructor should still review wording.
+
+## Independent review and fixes • 2026-12-27
+
+A fresh agent reviewed both courses. Fixed and published on 2026-12-27:
+
+- About 80 names from the mock exams were not taught in any lesson. New notes and word lists (words.txt) now teach them.
+- 63 first questions in course.txt and 7 in mock.txt have new wrong choices. Before, the longest choice was often right.
+- Readiness and day scores were too kind. Lost progress with two tabs, blank exams saved as mistakes, lost keyboard focus and hidden choices on short phones are fixed.
+- Question positions and right answers did not change. node test.js and python verify.py pass and now check these points.
+
+Not done: a check by a Japanese teacher, a real phone, and a real screen reader.

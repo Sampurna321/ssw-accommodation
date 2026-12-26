@@ -4,9 +4,20 @@
 
 A mobile-friendly 14-day Japanese and English course for the accommodation SSW 1 exam. The app uses original practice questions. It has no accounts. Use the same browser and device to retain progress. Clearing site data erases it.
 
-Every day has the same steps: read a work story and eight key ideas (`reading.txt`), learn the words, then practice. All days are open from the start.
+Every day has the same steps: read a work story and 8 to 16 key ideas (`reading.txt`), learn the words (`course.txt`, extra words in `words.txt`), then practice. All days are open from the start.
 
 Days 1–14 include 207 workplace and knowledge questions and 153 vocabulary questions. Ten mock exams have 36 questions each, 360 in total, and no question is in two exams. Students can take any exam at any time. Each exam has 30 theory questions (six per chapter, a practice design choice) and 6 practical questions.
+
+## Learning tools
+
+- Listen: the browser's own Japanese voice reads stories, notes, words, questions and explanations, normal or slow. Course words are read like their furigana. No audio files. Without a Japanese voice the buttons are hidden. There is no Listen button on exam questions.
+- Today's review: ten questions, mistakes first, then weak points from finished days. After one round it says it is done for today.
+- Fixed mistakes come back after 1 day and again after 4 days. Flashcard words come back after 1, 3, 7, 21 and 60 days.
+- Review shows each day's score. A mistake counts as wrong until it was also answered correctly on later days.
+- Exams start without English. The readiness goal is 3 passes in a row. Only exams without English count, and only if the exam is new or the last try was more than 14 days ago.
+- Unanswered exam questions are not saved as mistakes. A running exam can be stopped. Several open tabs share the same progress.
+- `test.js` fails if answers can be guessed from the length of the choices, or if too many exam answers are missing from the lessons.
+- `sw.js` saves the course for use without internet. `manifest.json` lets students add it to the home screen.
 
 ## Textbook coverage
 
@@ -36,5 +47,4 @@ The supplied December 2024 宿泊分野 学習用テキスト stays outside this
 
 ## Maintenance
 
-Read AGENTS.md and HANDOFF.md before editing. Serve with `python -m http.server`. No runtime dependencies. Use `python build.py` after content changes and commit data.js. `app.js`, `style.css`, `furigana.py`, `test.js` and `verify.py` are the same files as in the warehouse course (`倉庫/1号`). After changing one, copy it there and test both. Course settings are in `site.js`. See memory-bank/techContext.md for test and deployment commands.
-
+Read AGENTS.md and HANDOFF.md before editing. Serve with `python -m http.server`. No runtime dependencies. Use `python build.py` after content changes and commit data.js. `app.js`, `style.css`, `furigana.py`, `test.js`, `verify.py`, `readings.txt` and `sw.js` are the same files as in the warehouse course (`倉庫/1号`). After changing one, copy it there and test both. Course settings are in `site.js`. See memory-bank/techContext.md for test and deployment commands.

@@ -46,6 +46,10 @@ for n,q in old_groups('exams.txt'):
  mock.append(dict(day=n,q=q))
 
 for d,r in zip(days,read_stories(here/'reading.txt')):d.update(r)
+# Extra words for the list and flashcards. They have no "which term" question.
+for l in (here/'words.txt').read_text(encoding='utf8').splitlines():
+ d,*w=l.split('|')
+ days[int(d)-1]['v']+=map(pair,w)
 
 # Exams 4-10: seven more blocks of 36, laid out like the first three.
 topics=[groups(f) for f in sorted((here/'exams').glob('c*.txt'))]

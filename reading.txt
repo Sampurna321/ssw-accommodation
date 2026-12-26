@@ -9,6 +9,7 @@
 変更とキャンセル/Changes and cancellations|変更の電話では、宿泊日と予約者名を聞いて、予約を探します。人数が変わったら、大人と子どもの数をもう一度確認します。キャンセル料は宿泊約款の決まりに従います。/For a change, ask for the date and booking name to find the booking. If the number changes, check adults and children again. Cancellation fees follow the accommodation terms.
 ノーショー/No-show|連絡がなくて、お客様が来ないことをノーショーといいます。部屋を他の人に売れないので、宿は困ります。前の日までに予定を確認すると、防ぎやすくなります。/A no-show is a guest who does not come and does not call. The room could have been sold to someone else. Confirming the day before helps prevent it.
 よくある問い合わせ/Common questions|景色、食事の内容、近くの祭りなどをよく聞かれます。分からない時は、想像で答えません。「確認いたします」と言って調べます。/Guests often ask about the view, the food and local festivals. If you do not know, never guess. Say “I will check” and find out.
+大人数の部屋/Rooms for more people|トリプルは3人用の部屋です。コネクティングルームは、中のドアでつながった二つの部屋です。廊下に出ないで行き来できるので、大きい家族に合います。/A triple is a room for three. Connecting rooms are two rooms joined by a door inside. Guests can move between them without using the corridor, so they suit big families.
 #2
 >午後3時、大きいかばんを持った家族がホテルに着きました。ミンさんは背筋を伸ばして、笑顔で「いらっしゃいませ」と言います。/At 3 pm a family with large bags arrives. Min stands up straight, smiles and welcomes them.
 >ミンさんは名前と人数を確認して、鍵を両手で渡しました。それから館内図を見せて、大浴場と非常口の場所を説明しました。家族は安心して部屋へ行きました。/Min checks the name and number of guests and hands over the key with both hands. Then Min shows the map and explains where the public bath and emergency exits are. The family goes to the room feeling at ease.
@@ -31,6 +32,7 @@
 コンシェルジュ/Concierge|観光の相談、劇場やレストランの予約など、館外のことを手伝います。小さい施設では、フロントの人がこの仕事もします。/The concierge helps with things outside the hotel, such as sightseeing and bookings for theatres or restaurants. In small places the front desk does this too.
 旅館の仲居/Ryokan attendants|仲居は旅館でお客様を部屋へ案内し、食事を出します。一人のお客様と長く話すので、希望に早く気づけます。/At a ryokan, the attendant shows guests to the room and serves meals. They spend more time with each guest, so they notice wishes early.
 部屋に入る時/Entering a guest room|ノックをして、名前と用事を言って、許可を待ちます。返事がない時は入りません。注文を頼まれた時も同じです。部屋はお客様の大切な場所です。/Knock, say who you are and why you came, and wait for permission. If there is no answer, do not go in, even for an order. The room is the guest’s private space.
+電話で起こすサービス/Wake-up calls|モーニングコールは、お客様が頼んだ時刻に電話で起こすサービスです。日付、時刻、部屋番号をメモして復唱します。/A wake-up call wakes guests by phone at the time they ask for. Note the date, time and room number and repeat them back.
 #4
 >朝9時、チェックアウトのお客様が並んでいます。ミンさんは昨日の夜の伝票を先に準備しました。一人のお客様が「このジュースは飲んでいません」と言いました。/At 9 am guests are waiting to check out. Min has prepared last night’s slips in advance. One guest says, “I did not drink this juice.”
 >ミンさんは伝票を調べました。隣の部屋の注文でした。すぐに謝って、請求明細書を直しました。お客様は笑顔で帰りました。/Min checks the slips. It was an order from the next room. Min apologizes at once and corrects the bill. The guest leaves with a smile.
@@ -42,6 +44,8 @@
 支払い方法/Ways to pay|現金、カード、宿泊券などがあります。施設によって使える方法が違うので、確認してから答えます。/Guests may use cash, cards or vouchers. Each hotel accepts different methods, so check before you answer.
 チップの習慣/Tipping|日本では、普通はチップを払いません。サービス料が料金に入っている施設もあります。料金の表示を見て説明します。/People do not usually tip in Japan. Some places include a service charge in the price. Look at the price list when you explain.
 早い会計の準備/Preparing for a quick checkout|朝は忙しい時間です。追加の利用を先に調べて、明細を作っておきます。金額が違うと言われたら、支払いの前に伝票をもう一度見ます。/Mornings are busy. Check extras and prepare bills early. If a guest says the amount is wrong, look at the slips again before payment.
+荷物を預かる時/Storing bags|荷物を預かったら、番号が付いた引換札を渡します。返す時は、札の番号と荷物の番号が同じかを確認します。/When you store a bag, give the guest a claim tag with a number. When you return it, check that the numbers match.
+カードと領収書の宛名/Cards and the name on a receipt|クレジットカードは端末に差し込みます。暗証番号はお客様が自分で入れます。会社に出す領収書では、宛名を聞きます。宛名は、領収書に書く会社や人の名前です。/Insert a credit card into the terminal. Guests enter the PIN themselves. For a receipt for a company, ask what name to write on it.
 #5
 >空室が多い2月、会議でミンさんは新しいプランを考えます。上司は「だれに来てほしいですか」と聞きました。/It is February and many rooms are empty. At a meeting Min thinks about a new plan. The supervisor asks, “Who do you want to come?”
 >ミンさんは「海外から来る個人旅行のお客様です。近くのお茶の先生と協力して、茶道体験を付けたいです」と答えました。だれのためのプランかを決めると、内容も決めやすくなります。/Min answers, “Independent travelers from overseas. I want to work with a local tea teacher and add a tea ceremony.” Once you know who the plan is for, it is easier to decide what goes in it.
@@ -53,6 +57,7 @@
 預り金/Deposit|予約やサービスの利用を保証するために、先に受け取るお金です。デポジットともいいます。返す条件も説明します。/A deposit is money received in advance to guarantee a booking or service. Explain when it is returned.
 需要と料金/Demand and price|泊まりたい人が多い日は、需要が高い日です。需要に合わせて料金を変えることを、ダイナミックプライシングといいます。祭りの日は高く、雨の多い平日は安くします。/Demand is high when many people want to stay. Changing the price to match demand is dynamic pricing. The price may rise on a festival day and fall on a rainy weekday.
 地域を生かす/Using the local area|地元の食べ物、茶道、祭りは、その場所だけの魅力です。食事を企画する時は、だしや調味料の材料も調べます。食べられない物がある人もいるからです。/Local food, tea ceremony and festivals are special to the place. When you plan meals, check the stock and seasonings too, because some guests cannot eat certain things.
+早い予約と直前の予約/Early and last-minute bookings|早期割引は、何か月も前に予約した人に安くするプランです。直前割引は、今日や明日の空いている部屋を安く売る方法です。/An early discount rewards guests who book months ahead. A last-minute discount sells rooms still empty today or tomorrow.
 #6
 >月の終わりに、上司が表を見せました。「先月は100室のうち、毎日70室ぐらい売れました。でも、利益は少なかったです」と言います。/At the end of the month, the supervisor shows a table. “We sold about 70 of our 100 rooms every day last month. But our profit was small.”
 >ミンさんは「部屋が売れたのに、どうしてですか」と聞きました。上司は「料金を下げすぎたからです。数と値段の両方を見ましょう」と答えました。/Min asks, “We sold the rooms, so why?” The supervisor answers, “We cut the price too much. Let us look at both the number and the price.”
@@ -75,6 +80,8 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 写真のルール/Rules for photos|人の顔が写っている写真は、本人の許可をもらってから載せます。お客様の名前や部屋番号も見えないようにします。/Post photos with people’s faces only with their permission. Make sure guests’ names and room numbers cannot be seen.
 口コミの使い方/Using reviews|口コミは、宿を選ぶ人の参考になります。良い口コミにはお礼を言います。悪い口コミには謝って、何を直したかを伝えます。/Reviews help people choose a hotel. Thank guests for good ones. For bad ones, apologize and explain what you improved.
 分析と改善/Analysis and improvement|投稿の時間や内容と、反応を比べます。反応が良い方法を続けて、悪い方法は変えます。広報は、出して終わりではありません。/Compare the time and content of posts with the response. Keep what works and change what does not. Public relations does not end when you post.
+お客様の声を集める/Collecting guests’ opinions|アンケートは、全員に同じ質問をして答えを集める方法です。同じ質問なので、先月と今月の答えを比べられます。/A survey asks everyone the same questions. Because the questions are the same, you can compare last month with this month.
+外国語の案内/Information in other languages|日本語が読めないお客様のために、サイトに多言語ページを作ります。料金や決まりも正しく訳します。/For guests who cannot read Japanese, make multilingual pages on the site. Translate prices and rules correctly too.
 #8
 >ミンさんは先輩とロビーに立っています。お客様が来ました。先輩は笑顔で「いらっしゃいませ」と言ってから、ゆっくりおじぎをしました。/Min stands in the lobby with a senior colleague. A guest arrives. The colleague smiles, says “Irasshaimase”, and then bows slowly.
 >ミンさんは話しながらおじぎをして、声が小さくなりました。先輩は「先に言葉、後でおじぎです」と教えてくれました。/Min bows while speaking, and the voice becomes quiet. The colleague explains, “Words first, then the bow.”
@@ -97,6 +104,7 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 物の渡し方と示し方/Handing over and pointing|物はお客様が読める向きにして、両手で渡します。場所は指一本ではなく、四本の指をそろえて、手のひらを上にして示します。/Turn things so the guest can read them and use both hands. Show places with four fingers together and the palm up, not one finger.
 手伝う前に聞く/Ask before you help|おもてなしは、相手に必要なことを考えて行動することです。でも、必要な手伝いは人によって違います。障害のあるお客様にも、まず希望を聞きます。/Hospitality means thinking about what the person needs and acting on it. But needs differ. Ask guests with disabilities what they would like first.
 伝える方法/Ways to communicate|耳が聞こえない人には、筆談や手話など、本人が希望する方法を使います。日本語が難しい人には、短い文でゆっくり話します。/With deaf guests, use the way they prefer, such as writing or sign language. With people who find Japanese hard, speak slowly in short sentences.
+バリアフリー/Barrier-free|段差をなくしたり、手すりを付けたりして、だれでも動きやすくする考え方です。車いすの人、高齢の人、小さい子どもがいる人にも便利です。/Barrier-free means removing steps, adding handrails and so on, so everyone can move easily. It helps wheelchair users, older people and families with small children.
 #10
 >電話が鳴りました。「昨日予約したのに、メールが来ません」と、怒っている声が聞こえます。ミンさんは「でも」と言わないで、最後まで聞きました。/The phone rings. An angry voice says, “I booked yesterday but no email came.” Min does not say “but” and listens to the end.
 >「ご迷惑をおかけして、申し訳ございません。お調べします」と言って、名前と電話番号を聞きました。そして、上司に報告しました。お客様の声は、少しずつ静かになりました。/Min says, “I am sorry for the trouble. I will check.” Then Min asks for the name and phone number and reports to the supervisor. Little by little, the guest’s voice becomes calm.
@@ -119,6 +127,8 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 注文の確認/Checking orders|注文は最後に復唱します。品物、数、飲み物を出す時間を確かめます。間違えると、お客様も調理場も困ります。/Repeat the order at the end. Check the items, numbers and when to bring drinks. A mistake causes trouble for both guests and kitchen.
 食事の途中/During the meal|料理の進み方とグラスを見ます。食べ終わったように見えても、「お下げしてもよろしいですか」と聞きます。/Watch the pace of the meal and the glasses. Even if guests seem to have finished, ask “May I take your plate?”
 言葉と表情/Words and expression|熱い料理は「お熱いのでお気をつけください」と伝えます。口の両端を上げると、優しい顔になります。/For hot dishes, say “Please be careful, it is hot”. Raising the corners of your mouth gives a kind expression.
+席の種類/Kinds of tables|予約席は、来る前に準備しておく席です。禁煙席は、たばこを吸わない人の席です。個室は、他のお客様と離れた部屋で、静かに話せます。/A reserved table is prepared before the guest comes. A non-smoking table is for people who do not smoke. A private room is away from others, for quiet talks.
+テーブルサービスの道具/Things used at the table|トレーは、グラスなどをまとめて運ぶ物です。重い物は真ん中に置きます。おしぼりは手をふくための布です。コースターはグラスの下に敷いて、テーブルが濡れないようにします。/A tray carries several glasses at once. Put heavy things in the centre. An oshibori is a cloth for wiping hands. A coaster goes under a glass to keep the table dry.
 #12
 >秋の夜、旅館で会席料理を出します。海外のお客様が「どうして少しずつ出ますか」と聞きました。/On an autumn night Min serves a kaiseki dinner at a ryokan. A guest from overseas asks, “Why does the food come little by little?”
 >ミンさんは「一番おいしい時に食べていただくためです。今は、きのこと秋の魚が旬です」と説明しました。料理の意味が分かると、食事はもっと楽しくなります。/Min explains, “So you can enjoy each dish at its best. Mushrooms and autumn fish are in season now.” A meal is more fun when you know its meaning.
@@ -130,6 +140,7 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 シルバーの置き方/Setting cutlery|お皿の左にフォーク、右にナイフとスプーンを置きます。お客様は外側から使います。デザート用はお皿の上側、パン皿は左上です。/Forks go on the left, knives and spoons on the right. Guests use them from the outside in. Dessert cutlery goes above the plate and the bread plate at the upper left.
 食べている途中/Still eating|ナイフとフォークが、お皿の上でハの字になっている時は、まだ食べています。お皿を下げてはいけません。/When the knife and fork form a “ハ” shape on the plate, the guest is still eating. Do not take the plate.
 食べ終わった合図/Finished|ナイフとフォークが、お皿の右下にそろえて置いてある時は、終わりの合図です。声をかけてから下げます。/When the knife and fork lie side by side at the lower right, the guest has finished. Ask before taking the plate.
+小さい道具/Small tableware|箸置きは、使っていない箸の先を置く物です。バタースプレッダーは、パンにバターを塗るための小さいナイフです。洋食の前菜はオードブルともいいます。/A chopstick rest holds the tips of chopsticks when not in use. A butter spreader is a small knife for buttering bread. A Western starter is also called an hors d’oeuvre.
 #13
 >予約の時、お客様は「子どもが卵を食べられません」と言いました。当日、ミンさんはもう一度確認しました。/When booking, a guest said, “My child cannot eat eggs.” On the day, Min checks again.
 >メニューのソースに、卵が入っているかどうか分かりません。ミンさんは料理を出さないで、調理場に聞きました。ソースには卵が入っていました。確認したので、事故を防げました。/Min does not know if the sauce contains egg. Min does not serve the dish and asks the kitchen. The sauce contained egg. Checking prevented an accident.
@@ -141,6 +152,7 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 開店の準備/Before opening|テーブルを消毒して、食器、ナプキン、調味料を確認します。今日の予約とアレルギーの情報を、みんなで共有します。/Disinfect tables and check tableware, napkins and seasonings. Share today’s bookings and allergy information with everyone.
 閉店の仕事/After closing|掃除をして、使った物を補充し、廃棄物を決まった方法で片付けます。食品の温度も確認します。生の肉や魚は、他の食品と分けて保存します。/Clean, restock what was used and deal with waste in the set way. Check food temperatures. Store raw meat and fish apart from other food.
 注文の種類/Ways to order|アラカルトは、好きな料理を一つずつ選びます。ビュッフェは、並んだ料理を自分で取ります。テイクアウトは、持って帰ります。/À la carte means choosing dishes one by one. At a buffet, guests take food themselves. Takeout is food to take home.
+グルテンフリー/Gluten-free|グルテンは小麦などに入っている成分です。グルテンフリーは、それを使わない食事です。パンや麺だけでなく、しょう油やソースの材料も確認します。/Gluten is found in wheat and some other grains. Gluten-free food does not use it. Check not only bread and noodles but also soy sauce and other sauces.
 #14
 >夜中に火災報知器が鳴りました。ミンさんは訓練を思い出しました。大きい声で「火事です」と知らせて、119番に電話しました。/In the middle of the night the fire alarm sounds. Min remembers the drill, calls out “Fire!” loudly and phones 119.
 >お客様がエレベーターへ行こうとしました。ミンさんは「非常階段をお使いください」と案内しました。訓練をしていたので、落ち着いて行動できました。/A guest heads for the elevator. Min says, “Please use the emergency stairs.” Thanks to the drill, Min can act calmly.
@@ -152,3 +164,11 @@ SNSの使い方/Using social media|定期的に投稿して、コメントには
 病気を防ぐ/Preventing illness|石けんで手を洗い、よく触る所を消毒し、空気を入れ替えます。浴室や調理場は、すぐに掃除してカビや虫を防ぎます。/Wash hands with soap, disinfect surfaces people touch and let in fresh air. Clean bathrooms and kitchens promptly to prevent mold and pests.
 みんなが使いやすい宿/A hotel for everyone|手すりやスロープは、安全のための設備です。盲導犬はペットではないので、一緒に受け入れます。壊れた物は使用を止めて、責任者に報告します。/Handrails and ramps keep people safe. A guide dog is not a pet, so welcome it with its owner. Stop using broken things and report them.
 環境を守る/Protecting the environment|節水、節電、ごみの分別は、毎日できることです。食べ物の無駄を減らすことも、SDGsにつながります。/Saving water and power and sorting waste are things you can do every day. Reducing food waste also supports the SDGs.
+地震と津波の時/Earthquakes and tsunami|強く揺れている時は、机の下で頭を守ります。急いで外へ出ません。津波警報が出たら、海から離れて高い所へ行きます。荷物を取りに戻りません。/During strong shaking, protect your head under a desk. Do not rush outside. If there is a tsunami warning, move away from the sea to high ground. Do not go back for bags.
+煙とガス/Smoke and gas|煙がある時は、体を低くして、口を布で押さえて逃げます。ガスのにおいがしたら、元栓を閉めて担当者を呼びます。火花が出るので、電気のスイッチに触りません。/In smoke, stay low, cover your mouth with a cloth and get out. If you smell gas, close the main valve and call the person in charge. Do not touch light switches, because they can spark.
+けがをした時の道具/First-aid equipment|救急箱には、消毒の薬やばんそうこうが入っています。担架は、歩けない人を寝かせたまま運ぶ道具です。動かすと危ない時は、救急車を待ちます。/A first-aid kit has disinfectant and plasters. A stretcher carries a person who cannot walk. If moving them is dangerous, wait for the ambulance.
+夏と冬の病気/Summer and winter illness|熱中症は、暑い所で体の熱が上がる病気です。涼しい所で体を冷やし、自分で飲めるなら水分を勧めます。返事がおかしい時は119番です。ノロウイルスは冬に多く、吐いた物から広がります。手袋とマスクを着けて片付けます。/Heatstroke is when the body overheats. Cool the person in a cool place and offer water if they can drink by themselves. If they are confused, call 119. Norovirus is common in winter and spreads from vomit. Wear gloves and a mask to clean it up.
+鍵とカメラ/Keys and cameras|マスターキーは、全部の部屋を開けられる鍵です。使った人と時刻を記録して管理します。防犯カメラの映像では、入口に知らない人がいないかを確認します。/A master key opens every room. Record who used it and when. Use security cameras to check for strangers at the entrance.
+点検と修理/Checks and repairs|定期点検は、毎月など決まった日に消火器や設備を調べることです。壊れた物には使用中止の表示を貼って、専門の人に修理を依頼します。/A regular check means testing extinguishers and equipment on set days, such as every month. Put an “out of use” sign on broken things and ask a specialist to repair them.
+見えない人、聞こえない人のために/For guests who cannot see or hear|点字は、指で触って読む文字です。エレベーターのボタンなどにあります。筆談ボードは、耳が聞こえない人と書いて話すための道具です。/Braille is read by touch, for example on elevator buttons. A writing board is for talking in writing with people who cannot hear.
+洗濯とごみを減らす/Less laundry and waste|連泊のお客様に、シーツなどのリネンを替えるか聞きます。交換を減らすと、水と電気を節約できます。紙のストローや木の歯ブラシを使うと、プラスチックのごみが減ります。/Ask guests staying several nights if they want fresh sheets. Fewer linen changes save water and electricity. Paper straws and wooden toothbrushes reduce plastic waste.

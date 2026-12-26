@@ -1,0 +1,10 @@
+1|トリプル/Triple room|コネクティングルーム/Connecting rooms
+3|モーニングコール/Wake-up call
+4|引換札/Claim tag|クレジットカード/Credit card|宛名/Name on a receipt
+5|早期割引/Early discount|直前割引/Last-minute discount
+7|アンケート/Survey|多言語ページ/Multilingual page
+9|バリアフリー/Barrier-free
+11|予約席/Reserved table|禁煙席/Non-smoking table|個室/Private room|トレー/Tray|おしぼり/Hand towel|コースター/Coaster
+12|箸置き/Chopstick rest|バタースプレッダー/Butter spreader|オードブル/Hors d’oeuvre
+13|グルテンフリー/Gluten-free
+14|津波/Tsunami|元栓/Main valve|救急箱/First-aid kit|担架/Stretcher|熱中症/Heatstroke|ノロウイルス/Norovirus|マスターキー/Master key|防犯カメラ/Security camera|定期点検/Regular check|修理/Repair|使用中止/Out of use|点字/Braille|筆談ボード/Writing board|リネン/Linen
