@@ -1,0 +1,96 @@
+@1|連絡先/Contact details|宿泊日/Stay date|交通手段/Transport
+予約後に変更を知らせるために必要な情報は？/What lets the hotel notify a guest of changes?|電話番号やメールアドレスを使います。/Use a telephone number or email.
+空室を調べるために最初にカレンダーで見る情報は？/What do you locate on the calendar for an availability check?|泊まりたい日を確認します。/Check when they want to stay.
+「バスで行きます」は何についての答えですか。/Which booking field does “We’ll come by bus” answer?|到着までの移動方法です。/It describes how they will travel.
+@2|予約確認/Booking verification|館内案内/Facility guidance|個人情報の管理/Personal data management
+受付で予約表と口頭で聞いた宿泊人数を比べる目的は？/Why compare the registered party size with the guest’s answer?|予約内容の違いを見つけます。/Identify mismatches in the booking.
+受付で非常口や浴場までの道順を示す仕事は？/Which task includes showing the way to exits and baths?|安全で快適な滞在を助けます。/Help guests move around safely and comfortably.
+宿泊者名簿を他の人に見せない理由は？/Why shield the register from other visitors?|氏名や住所を守ります。/Protect names and addresses.
+@5|デポジット/Deposit|手数料/Commission|特典/Perk
+宿泊を保証するため、到着前に預かる金額は？/What sum is held before arrival to secure a stay?|利用を保証する預り金です。/The hotel holds it as a guarantee.
+宿が予約サイトに販売額の一部を払います。この費用は？/What does a hotel pay a booking site as a share of sales?|仲介に対する支払いです。/It pays for intermediary services.
+早く予約した人だけが無料で受け取るお土産は何ですか。/How would you classify a free gift for early bookers?|予約の条件に付くサービスです。/It is a benefit tied to booking terms.
+@7|公式サイト/Hotel website|SNS/Social media|アンケート/Survey
+自社のドメインで部屋の設備、地図、予約画面をまとめる場所は？/Where do room details, maps and booking pages sit on the hotel’s own domain?|直接予約の入口になります。/It serves as a direct booking channel.
+フォロワーが写真に「いいね」を付けて交流する場所は？/Where can followers interact by liking photos?|投稿を通じて交流します。/Engagement happens through posts.
+全員に同じ質問をして清掃の満足度を五段階で集める方法は？/How can you ask everyone the same question about cleanliness on a five-point scale?|回答を比べて改善します。/Compare standardized responses to improve service.
+@8|15度/15°|30度/30°|45度/45°
+会釈に一番近い角度は？/What angle is closest to an eshaku?|すれ違う時の浅いおじぎです。/Use a shallow bow when passing.
+一般的なお迎えの敬礼は何度ですか。/How deep is the usual welcoming bow?|会釈より深い普通礼です。/The standard bow is deeper than a nod.
+最敬礼で体を前に倒す角度は？/How far forward do you bend for saikeirei?|おわびなどに使う深い礼です。/This deep bow suits an apology.
+@9|いらっしゃる/Go or come respectfully|参る/Go or come humbly|行きます/Go politely
+「お客様がロビーへ行く」の尊敬語は？/Honor the guest’s action of going to the lobby.|相手の動作を高めます。/Elevate the guest’s action.
+「私がすぐ行く」の「行く」を謙譲語にすると？/Which humble verb replaces go when you go immediately?|自分の動作に使います。/Use this for your own action.
+「行く」に「ます」を付けた形は？/Which is the masu form of iku?|丁寧な言い方です。/This uses a polite ending.
+@11|身だしなみ/Grooming|配膳/Table service|注文確認/Order confirmation
+勤務前に靴の汚れや制服のしわを調べます。何の確認ですか。/What are you checking when inspecting shoes and uniform before work?|清潔な印象を作ります。/A neat appearance communicates cleanliness.
+料理をお客様の正面に向けて並べます。どの作業ですか。/What task involves placing dishes facing the guest?|美しく見える向きで出します。/Present dishes from their best angle.
+「紅茶は二つでよろしいですか」と聞く目的は？/Why ask if two teas are correct?|聞き間違いを防ぎます。/Prevent order errors.
+@12|地産地消/Local sourcing and use|旬/Peak season|一汁三菜/One soup and three dishes
+村で育てた野菜を同じ村の旅館が使う取り組みは？/How do you describe a village inn using vegetables from its village?|生産地で消費します。/Consume products locally.
+魚の味が一番良い時期を示す言葉は？/Which word describes the best time of year for a fish?|季節のおいしさを生かします。/Take advantage of seasonal flavor.
+汁物と主菜一つ、副菜二つをご飯に合わせる形は？/Rice is served with soup, one main and two sides. Which meal pattern fits?|主菜と副菜で三菜です。/The main and sides total three dishes.
+@14|119番への通報/Calling 119|避難誘導/Guiding evacuation|避難訓練/Evacuation drill
+救急車を呼ぶために住所と症状を消防に伝える行動は？/Which action gives the fire service an address and symptoms to request an ambulance?|救急の連絡先は119番です。/Japan uses 119 for ambulances.
+火災の時にお客様を安全な出口まで案内する仕事は？/What is guiding guests to safe exits during a real fire called?|使える経路を選びます。/Choose a safe available route.
+災害が起こる前に、逃げる手順を全員で練習する活動は？/What is group practice of escape procedures before a disaster?|本番に備えて繰り返します。/Rehearse to prepare for emergencies.
+@14|節電/Power saving|節水/Water conservation|分別/Waste sorting
+空室の不要な照明を消す目的は？/Why switch off unnecessary lights in vacant rooms?|電気の無駄を減らします。/Reduce electricity use.
+使っていない蛇口を閉める目的は？/Why turn off an unused tap?|水を流し続けないためです。/Avoid running water needlessly.
+びんと紙をごみ箱に別々に入れる行動は？/What is placing bottles and paper into different bins called?|種類に合わせて捨てます。/Separate materials by type.
+@6|50％/50%|60％/60%|80％/80%
+販売可能な50室のうち、25室が空いています。今日のOCCは？/Of 50 available rooms, 25 are vacant. Find today’s OCC.|売れた25室を50で割ります。/25 sold divided by 50.
+昨日の客室売上は12万円、ADRは1万円。販売可能な20室の稼働率は？/Revenue was ¥120,000 at ¥10,000 ADR with 20 rooms available. Find occupancy.|12室が売れたので12÷20です。/12 rooms sold out of 20.
+営業報告に「ADRは9000円、RevPARは7200円」とあります。稼働率は？/The report lists ¥9,000 ADR and ¥7,200 RevPAR. What is occupancy?|7200を9000で割ります。/Divide 7,200 by 9,000.
+@10|担当者に取り次ぐ/Transfer to the colleague|折り返しの連絡先を聞く/Ask for a callback number|責任者に報告する/Report to the supervisor
+相手の名前を確認しました。希望の担当者は今すぐ電話に出られます。次は？/You verified the caller’s name. The requested colleague is free now. Next step?|相手の名前を伝えてつなぎます。/Announce the caller before connecting.
+担当者は外出中です。「帰ったら電話をください」と言われ、番号は不明です。/A caller wants a call back when your colleague returns. You lack their number.|番号を聞いて復唱します。/Ask for the number and repeat it.
+料金の苦情を聞いておわびしました。返金には上司の許可が必要です。/You apologized for a billing complaint. A refund needs manager approval.|勝手に返金を約束しません。/Avoid unauthorized promises.
+@3|仲居/Ryokan attendant|ドアマン/Doorman|コンシェルジュ/Concierge
+旅館でお迎えから客室での夕食の世話まで行うのは？/Who welcomes people and helps serve dinner in their room at a ryokan?|旅館特有の接客の仕事です。/This role is specific to Japanese inns.
+ホテルの玄関で車から降りる方を迎え、受付へ案内するのは？/Who greets people stepping out of cars and directs them to reception?|玄関で出迎えと見送りをします。/The role covers greetings and farewells at the entrance.
+大きなホテルで観光や劇場の手配を専門にするのは？/Who specializes in arranging outings and theater visits in a large hotel?|館外の案内にも詳しい人です。/This specialist knows the surrounding area.
+@4|サービス料/Service charge|入湯税/Bathing tax|宿泊税/Accommodation tax
+明細に「接客などの費用として室料の10％」とあります。どの項目ですか。/Which line covers a stated 10% hospitality fee on the room rate?|税とは別のサービスの対価です。/It is a fee for service.
+明細で温泉の利用に関係する税は？/Which tax on the statement relates to hot spring use?|温泉の入浴に関係します。/It relates to bathing in hot springs.
+地域によってホテルに泊まることに対してかかる税は？/What tax in some areas specifically applies to staying overnight?|地域ごとに条件を確認します。/Check the conditions for the area.
+@5|連泊/Consecutive nights|日帰り/Day trip|一泊二食/One night with two meals
+同じホテルで月曜から木曜の朝まで過ごす泊まり方は？/What describes staying Monday to Thursday morning at one hotel?|月曜の夜から三泊です。/The guest stays three nights in a row.
+宿泊せずに昼食と温泉を楽しむプランは？/Which plan combines lunch and the hot spring with no overnight stay?|その日のうちに帰ります。/The guest returns the same day.
+土曜の夕食と日曜の朝食を含む一晩のプランは？/Which overnight plan includes Saturday dinner and Sunday breakfast?|夕食と朝食で二食です。/Dinner and breakfast make two meals.
+@6|稼働率/Occupancy rate|客室平均単価/Average daily rate|レベニューマネジメント/Revenue management
+売れた室数を販売可能な室数で割って求める割合は？/Which ratio divides sold rooms by available rooms?|割合を百分率で示します。/Report the share as a percentage.
+売れた部屋一室の平均価格を示す指標は？/Which indicator represents the mean price of a sold room?|売上を稼働した室数で割ります。/Divide revenue by occupied rooms.
+需要を予測し、価格や販売数を調整して利益を高める考え方は？/Which approach forecasts demand and manages prices and sales for profit?|過去の予約や市場を分析します。/Study past bookings and market conditions.
+@9|筆談/Written communication|手話/Sign language|バリアフリー/Barrier-free access
+紙とペンでやり取りする方法は？/What is communicating using paper and pen called?|文字で伝え合います。/Both parties use writing.
+手の動きや表情を使う言語は？/Which language uses hand movements and facial expressions?|本人が希望する言語で対応します。/Use the guest’s preferred form of communication.
+段差をなくして誰でも移動しやすくする考え方は？/Which idea removes steps and obstacles for easier access?|利用しにくい所を減らします。/Remove obstacles to access.
+@10|お先に失礼します/Excuse me for leaving first|お疲れ様でした/Thank you for your work|休憩に入ります/I am going on break
+自分の勤務が終わり、まだ働く人に帰ることを伝えます。/Your shift has ended and colleagues are still working. What do you say?|先に帰る側の言葉です。/The departing person says this.
+同僚の仕事が終わりました。残る自分がねぎらいます。/Your colleague finishes work. How do you acknowledge their efforts as you stay?|相手の働きに感謝を伝えます。/Recognize the other person’s work.
+勤務の途中で昼休みに行くことを同僚に伝えます。/Tell colleagues you are leaving for a mid-shift lunch break.|休む前に声をかけます。/Let the team know before leaving the desk.
+@12|ナイフ/Knife|フォーク/Fork|バタースプレッダー/Butter spreader
+洋食で肉を切るため基本的に右手で持つ物は？/Which utensil is normally held in the right hand to cut meat?|切る道具は右に置きます。/The cutting utensil sits to the right.
+洋食で肉を押さえるため左手で持つ物は？/Which utensil is held in the left hand to steady meat?|左側に並べます。/Set it to the left.
+パンにバターを塗る専用の道具は？/What is the dedicated utensil for spreading butter on bread?|パンを直接バターに付けません。/Avoid dipping bread directly into butter.
+@13|アラカルト/À la carte|ビュッフェ/Buffet|テイクアウト/Takeout
+店内でコースを選ばず単品ごとに注文して食べる形式は？/Which dine-in style lets guests order separate items instead of a set meal?|メニューから一品ずつ選びます。/Choose each dish from a menu.
+大皿に並ぶ多くの料理から自分で取る形式は？/What style lets diners help themselves from platters?|自分で量を決められます。/Diners choose their own portions.
+料理を箱に入れてもらい、店の外で食べる形式は？/What is ordering a boxed meal to eat away from the restaurant called?|店から持ち帰ります。/The diner takes the meal away.
+@14|火災報知器/Fire alarm|消火器/Fire extinguisher|非常口/Emergency exit
+火災を知らせて周りに危険を伝える設備は？/Which installation warns people of a fire?|音などで異常を知らせます。/Signals alert people to danger.
+安全な範囲で初期消火に使う持ち運べる器具は？/Which portable device is for early firefighting when safe?|使い方を訓練で学びます。/Learn its use in drills.
+避難経路の先で建物の外へ出るための出口は？/Which marked exit leads out of the building during evacuation?|普段から位置を確かめます。/Learn its location in advance.
+@14|手すり/Handrail|スロープ/Ramp|空調設備/Climate control
+階段を上る人が手でつかんで体を支える設備は？/Which fitting supports people climbing stairs by giving them a grip?|転倒の防止に役立ちます。/It helps prevent falls.
+車いすで段差を越えられるようにする傾斜のある通路は？/Which sloped path gives wheelchair users access across a change in level?|段差の移動を助けます。/It bridges different levels.
+客室の温度を調整するために点検する設備は？/Which equipment regulates room temperature and needs inspection?|冷房や暖房の異常を確認します。/Check heating and cooling for faults.
+@1|予約を確定する/Confirm the booking|別の日を提案する/Offer another date|取消料を案内する/Explain the cancellation fee
+空室があり、利用条件も全て確認済みです。「この内容で予約します」と言われました。/Availability and terms are verified. The guest asks to book now.|合意した内容で登録します。/Record the agreed booking.
+土曜日は満室です。「近い日ならいつでもいいです」と言われました。/Saturday is full. The caller can stay on a nearby date.|他の日の空室を調べます。/Check other dates before making an offer.
+本人確認が済み、当日の取消料が発生します。「いくらですか」と聞かれました。/The guest is verified. A same-day cancellation fee applies and they request the amount.|約款に従い金額を説明します。/Explain the charge under the booking terms.
+@13|提供を止めて確認する/Hold service and verify|別の清潔な器具を使う/Use separate clean utensils|本人の希望を聞く/Ask about individual preferences
+そばアレルギーの方の料理です。だしの成分が不明で、今から出すところです。/A guest has a buckwheat allergy. You are about to serve a dish with unidentified stock.|成分が分かるまで出しません。/Wait until the ingredients are verified.
+生肉を切った包丁が置いてあります。これから生で食べる野菜を切ります。/A knife used for raw meat is on the counter. You need to slice salad vegetables.|生肉の菌が移るのを防ぎます。/Prevent transfer of bacteria from meat.
+「ベジタリアンです」とだけ聞きました。卵を食べるか分かりません。/A vegetarian guest has not told you whether they eat eggs. How do you learn their preference?|食べられる物は人によって違います。/Individual diets differ.

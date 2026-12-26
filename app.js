@@ -79,7 +79,7 @@ function home() {
     title(n) +
     '</h1><div class="meta">' +
     icon("time") +
-    (n === 14 ? "60" : "15") +
+    (n === 14 ? "60" : "25") +
     " min　" +
     icon("words") +
     (n === 14
@@ -89,7 +89,9 @@ function home() {
     btn(
       "open" + n,
       (done === 15
-        ? "Retake mock"
+        ? r
+          ? "Resume exam"
+          : "New mock exam"
         : r
           ? "Continue lesson"
           : n === 14
@@ -146,9 +148,18 @@ function lesson() {
     "</h2><h3>Vocabulary · ことば</h3>" +
     vocab(day) +
     btn("cards", "Practice flashcards " + icon("words"), "back") +
-    "<h3>Key points · ポイント</h3>" +
-    d.q.map((q) => "<p>" + pair(q[4]) + "</p>").join("") +
-    btn("begin", "Practice · " + d.q.length + " questions " + icon("go")) +
+    "<p>" +
+    d.terms +
+    " workplace questions · " +
+    d.v.length +
+    " vocabulary questions</p>" +
+    btn("begin", "Start practice " + icon("go")) +
+    "<details><summary>Study notes · ポイント</summary>" +
+    d.q
+      .slice(0, d.terms)
+      .map((q) => "<p>" + pair(q[4]) + "</p>")
+      .join("") +
+    "</details>" +
     "</section>"
   );
 }
@@ -171,6 +182,44 @@ function words() {
     "</div>"
   );
 }
+function addScore(r) {
+  const count = (start, end) =>
+    r.ids.slice(start, end).filter((_, i) => r.answers[start + i] === 1).length;
+  state.history.push([count(0, 30), count(30, 36)]);
+}
+if (!state.history) {
+  state.history = [];
+  if (state.last) addScore(state.last);
+}
+// Extend unfinished lessons without disturbing their saved order or answers.
+for (let d = 0; d < 14; d++) {
+  const r = state.runs[d];
+  if (!r) continue;
+  for (let i = r.ids.length; i < days[d].q.length; i++) {
+    r.ids.push(id(d, i));
+    r.orders.push(shuffle());
+  }
+}
+function historyList() {
+  return state.history.length
+    ? "<h3>Exam history · きろく</h3>" +
+        state.history
+          .map(
+            ([k, p], i) =>
+              "<p><strong>#" +
+              (i + 1) +
+              "　" +
+              (k >= 20 && p >= 4 ? "Pass" : "Review") +
+              "</strong>　Knowledge " +
+              k +
+              "/30 · Practical " +
+              p +
+              "/6</p>",
+          )
+          .reverse()
+          .join("")
+    : "";
+}
 function intro() {
   if (state.done < 14)
     return (
@@ -183,16 +232,27 @@ function intro() {
   return (
     '<section class="card"><label>Day 15　·　60 min</label><h2>' +
     title(14) +
-    '</h2><p>30 knowledge questions and 6 practical scenarios. Choose one of three answers. Aim for at least 65% in each section (20/30 and 4/6).</p><p>The timer continues if you leave. Unanswered questions count as incorrect. You can check and change answers before submitting. Turn off English for exam practice.</p><p lang="ja">60分で36もん。三つの中から一つえらびます。学科と実技はそれぞれ65％以上で合格です。</p>' +
+    "</h2><p>Attempt #" +
+    (state.history.length + 1) +
+    ' · 30 knowledge questions and 6 practical scenarios.</p><p>108 questions rotate across three exams. After that, mixed sets reuse earlier questions. Consecutive exams never share a question.</p><p>Choose one of three answers. Aim for at least 65% in each section (20/30 and 4/6).</p><p>The timer continues if you leave. Unanswered questions count as incorrect. You can check and change answers before submitting. Turn off English for exam practice.</p><p lang="ja">60分で36もん。三つの中から一つえらびます。学科と実技はそれぞれ65％以上で合格です。</p>' +
     (state.runs[14]
       ? btn("resume", "Resume exam " + icon("go"))
-      : btn("begin", "Start mock exam " + icon("go"))) +
+      : btn(
+          "begin",
+          "Start exam #" + (state.history.length + 1) + " " + icon("go"),
+        )) +
     (state.last ? btn("last", "Last results", "back") : "") +
+    historyList() +
     "</section>"
   );
 }
 function start() {
-  const ids = review ? [...state.miss] : days[day].q.map((_, i) => id(day, i));
+  let ids;
+  if (review) ids = [...state.miss];
+  else if (day === 14) {
+    if (!state.papers?.length) state.papers = makePapers(state.last?.ids);
+    ids = state.papers.shift();
+  } else ids = days[day].q.map((_, i) => id(day, i));
   const r = { ids, pos: 0, answers: {}, orders: ids.map(shuffle) };
   if (review) review = r;
   else {
@@ -243,7 +303,13 @@ function quiz() {
         ? i < 30
           ? "Knowledge · 学科"
           : "Practical · 実技"
-        : "Day " + (day + 1) + (i === 0 ? " · Reading" : " · Practice")) +
+        : "Day " +
+          (day + 1) +
+          (i === 0
+            ? " · Reading"
+            : i >= days[day].terms
+              ? " · Vocabulary"
+              : " · Practice")) +
     "</label>" +
     (mock ? '<strong id="clock"></strong>' : "") +
     "<strong>" +
@@ -316,6 +382,7 @@ let result;
 function finish(r) {
   result = r;
   if (r.until) {
+    addScore(r);
     state.last = r;
     r.ids.forEach((k, i) => mark(k, r.answers[i]));
     day = 14;
@@ -353,7 +420,9 @@ function results() {
       : "") +
     (!review && day < 14
       ? btn("open" + (day + 1), "Start Day " + (day + 2) + icon("go"))
-      : btn("home", "Study plan")) +
+      : mock
+        ? btn("exam", "Next mock exam " + icon("go"))
+        : btn("home", "Study plan")) +
     " " +
     (state.miss.length ? btn("miss", "Review mistakes", "back") : "") +
     (mock

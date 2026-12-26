@@ -1,0 +1,156 @@
+@1|シングル/Single|ツイン/Twin|デイユース/Day use
+一人で一泊。小さいベッド一つで十分です。/One guest needs just one small bed overnight.|一人用のベッドが一つです。/A single has one single bed.
+友人と二人で一泊。別々のベッドが必要です。/Two friends staying overnight want separate beds.|ベッドを二台用意します。/They need two beds.
+昼に休んで夕方に帰ります。/A visitor wants to rest at noon and leave that evening.|夜は泊まりません。/There is no overnight stay.
+@1|地域の行事/Local events|客室からの景色/Room view|食事の内容/Meal details
+「この町の秋祭りはいつですか」/When is this town’s autumn festival?|地元の予定を確認します。/Consult the local calendar.
+「窓から山が見えるのはどの部屋ですか」/Which rooms face the mountains?|部屋の向きで変わります。/It depends on which way the room faces.
+「朝ご飯はパンですか、ご飯ですか」/Do you serve bread or rice at breakfast?|朝食のメニューを確認します。/Check the breakfast menu.
+@2|予約を調べる/Look up the booking|鍵を渡す/Hand over the key|館内を案内する/Explain the facilities
+到着した方の名前を聞きました。まだ予約表を見ていません。/You have a name but have yet to check the arrivals list.|名前と日付を照らし合わせます。/Match the name and date.
+受付と部屋の説明が終わりました。カードキーはまだ手元にあります。/Registration and directions are complete. You still hold the key card.|相手に向けて両手で渡します。/Present it with both hands facing the guest.
+「鍵は受け取りました。朝食会場はどこですか」/I have my key. Where is breakfast served?|場所と時間を伝えます。/Give the location and hours.
+@2|午前10時/10 am|午後2時/2 pm|午後3時/3 pm
+退室は午前11時まで。1時間前に出る予定です。/Checkout is by 11 am. The guest plans to leave an hour early.|11時の1時間前です。/Subtract one hour from 11 am.
+午後3時から入室できます。お客様は1時間早く着きます。/Rooms open at 3 pm. A guest arrives one hour early.|入室前に荷物を預かれるか確認します。/Check luggage storage before check-in.
+案内に「入室は15時から」とあります。/The notice says room access begins at 15:00.|15時は午後3時です。/Subtract 12 for the afternoon hour.
+@3|ハウスキーパー/Housekeeper|コンシェルジュ/Concierge|ドアマン/Doorman
+「部屋のシーツを交換してください」/Please change my sheets.|寝具は客室清掃の担当です。/Bedding falls under housekeeping.
+「近くの劇場の席を手配したいです」/I need help booking seats at a nearby theater.|館外の手配を手伝います。/The concierge helps with outside arrangements.
+玄関に車が着きました。車のドアを開けてお迎えします。/A car arrives at the entrance. Someone opens its door to welcome the guests.|玄関で出迎える担当です。/This role welcomes arrivals at the door.
+@3|注文を復唱する/Repeat the order|入室の許可を待つ/Wait for permission|電話を切る/End the call
+「コーヒー二つ、紅茶一つです」と内線で注文を受けました。/You take a phone order for two coffees and one tea.|種類と数を声に出して確認します。/Read back the items and quantities.
+飲み物を届け、呼び鈴を鳴らしたところです。/You have just rung the doorbell with the drinks.|注文だけでは入れません。/An order alone does not authorize entry.
+用件を確認し、あいさつの後で相手が受話器を置きました。/The request is confirmed and the caller has hung up after saying goodbye.|相手が切った後に静かに置きます。/Replace the handset quietly after the guest.
+@4|8000円/¥8,000|8800円/¥8,800|9600円/¥9,600
+朝食込みで8000円。朝食の通常料金は800円。他の利用はありません。/Breakfast normally costs ¥800 but is included in the ¥8,000 rate. No extras.|朝食をもう一度足しません。/Do not add breakfast twice.
+室料8000円にサービス料10％だけを足します。/Add only a 10% service charge to ¥8,000.|8000円の10％は800円です。/Ten percent is ¥800.
+室料8000円と別料金の朝食800円を二人分。合計は？/Room ¥8,000 plus two breakfasts at ¥800 each. Total?|800円を二人分足します。/Add ¥1,600 for both meals.
+@4|請求明細書/Itemized bill|領収書/Receipt|お釣り/Change
+「払う前に一つずつ料金を見たいです」/Before I pay, may I see every charge?|項目ごとの金額を示します。/Show an itemized breakdown.
+「支払いが終わった証明を会社に出します」/My employer needs proof I paid.|支払いを確認して発行します。/Issue it once payment is confirmed.
+「9000円の会計に一万円を出しました。差額をください」/I paid ¥10,000 on a ¥9,000 bill. Please return the difference.|1000円を返します。/Return ¥1,000.
+@5|ダイレクトブッキング/Direct booking|OTA/Online travel agency|FIT/Independent traveler
+旅行会社を通さず、旅館に直接電話をして予約しました。/The guest called the inn directly without an agency.|施設と直接契約する方法です。/The agreement is directly with the property.
+複数の宿をネットで販売し、予約を仲介する会社です。/A company sells stays at many hotels online and handles bookings.|販売の手数料がかかる場合があります。/An intermediary may charge commission.
+団体ツアーを使わず、自分で行き先を決める人です。/A person chooses destinations independently of group tours.|予約の方法ではなく旅行者の種類です。/This describes a traveler, not a channel.
+@5|スイートルーム/Suite|ランチビュッフェ/Lunch buffet|連泊割引/Multi-night discount
+予算に余裕があり、寝室と居間が別の部屋を希望しています。/A guest with a generous budget wants separate sleeping and living areas.|広い特別室を提案します。/Suggest a spacious premium room.
+近所の人が昼にいろいろな料理を自由に選びたいそうです。/Local residents want to select from many dishes at midday.|宿泊以外の企画もできます。/Plans can also serve non-residents.
+同じ部屋に五泊する人の負担を減らしたいです。/You want to cut the cost for guests staying five nights in one room.|泊数に応じて安くします。/Discount according to length of stay.
+@6|OCC/Occupancy|ADR/Average daily rate|RevPAR/Revenue per available room
+20室のうち15室が売れたので、75％と報告しました。/You report 75% after selling 15 of 20 rooms.|15÷20を百分率にします。/Express 15 divided by 20 as a percentage.
+客室売上15万円を売れた15室で割りました。/You divided ¥150,000 in room revenue by 15 rooms sold.|売れた部屋だけを数えます。/Only occupied rooms count here.
+売上15万円を空室も含めた販売可能な20室で割りました。/You divided ¥150,000 by all 20 available rooms including vacancies.|一室あたり7500円です。/This gives ¥7,500 per available room.
+@6|6000円/¥6,000|8000円/¥8,000|10000円/¥10,000
+ADRが8000円、稼働率が75％の時のRevPARは？/Find RevPAR at ¥8,000 ADR and 75% occupancy.|8000×0.75で計算します。/Multiply 8,000 by 0.75.
+客室売上16万円で20室が売れました。ADRは？/20 rooms sold for ¥160,000. Find ADR.|160000÷20です。/Divide 160,000 by 20.
+RevPARが5000円で稼働率50％。ADRは？/RevPAR is ¥5,000 at 50% occupancy. Find ADR.|5000÷0.5です。/Divide 5,000 by 0.5.
+@7|予約システム/Booking system|検索エンジン最適化/Search engine optimization|サイトの更新/Site update
+深夜でも空室を見て、その場で予約を確定したいです。/Visitors want to check availability and confirm online even at midnight.|受付時間外にも予約できます。/Online booking works outside desk hours.
+「駅前の旅館」で検索した人にページを見つけてもらいたいです。/You want people searching for inns near the station to find your page.|場所に合う言葉を自然に使います。/Use relevant local terms naturally.
+先月で終わった割引がまだトップページに出ています。/Last month’s expired discount is still on the homepage.|古い案内を直して誤解を防ぎます。/Remove stale information to avoid confusion.
+@7|地域との協力/Local partnership|効果の分析/Performance analysis|コメントへの返信/Replying to comments
+商店街と一緒に祭りを紹介し、お互いのアカウントを紹介します。/You and local shops tag each other to promote a festival.|地域全体の魅力を伝えます。/Joint promotion showcases the whole area.
+朝と夜の投稿で予約ページを開いた人数を比べます。/Compare booking-page visits from morning and evening posts.|次の投稿時間を決める材料です。/This informs future posting times.
+写真の下に「駅から歩けますか」と質問が来ました。/Someone asks under a photo whether they can walk from the station.|正確な道順を早めに伝えます。/Respond promptly with accurate directions.
+@8|会釈/Light bow|普通礼/Standard bow|最敬礼/Deep bow
+食事中のお客様のテーブルを離れます。/You step away from a guest’s table during dinner.|約15度の軽いおじぎです。/Use a slight bow of about 15°.
+新しく到着したお客様に「いらっしゃいませ」と言いました。/You have just welcomed a new arrival.|お迎えは約30度が基本です。/About 30° is usual for a welcome.
+お帰りのお客様を玄関で丁寧にお見送りします。/You give a formal farewell to departing guests at the entrance.|教科書では約45度です。/The textbook uses about 45° here.
+@8|肩の力を抜く/Relax the shoulders|かかとを付ける/Bring heels together|右手を下に重ねる/Place the right hand underneath
+背筋は伸びていますが、肩が上がって緊張して見えます。/Your back is straight but raised shoulders look tense.|肩を自然な位置に戻します。/Let the shoulders settle naturally.
+足を広げて立っています。足元を直します。/You are standing with feet wide apart. Correct your stance.|つま先は少し開きます。/Keep toes slightly apart.
+腰より少し下で手を重ねます。教科書の手の位置は？/Fold your hands slightly below the waist. Which hand position does the text show?|右手の上に左手を軽く置きます。/Rest the left hand lightly over the right.
+@9|尊敬語/Respectful form|謙譲語/Humble form|丁寧語/Polite form
+「社長がおっしゃる」の「おっしゃる」は？/Classify ossharu in a sentence about what the director says.|相手の「言う」を高めます。/It elevates the other person’s act of speaking.
+「私が申します」の「申す」は？/Classify mōsu when speaking about yourself.|自分の「言う」を低くします。/It humbles your own act of speaking.
+「こちらが入口です」の「です」は？/Classify desu in a polite statement identifying the entrance.|文の終わりを丁寧にします。/It makes the sentence ending polite.
+@9|上司に相談する/Consult a supervisor|声をかける/Offer assistance|荷物を丁寧に運ぶ/Carry the bags with care
+急な特別料金の希望があり、自分では決められません。/A guest asks for a special rate beyond your authority.|すぐに断らず、できることを確かめます。/Check what is possible before declining.
+ロビーで周りを見ながら何かを探している方がいます。/Someone in the lobby seems to be looking for something.|「何かお探しですか」と聞きます。/Ask if they are looking for something.
+「このかばんを部屋までお願いします」と預かりました。/A guest entrusts a bag to you for delivery to their room.|壊れ物にも注意して届けます。/Protect fragile contents during delivery.
+@10|名乗る/Identify yourself|保留にする/Put on hold|復唱する/Repeat back
+外からの電話を取ったばかりです。/You have just picked up an outside call.|施設名を伝え、安心してもらいます。/State the hotel name to reassure the caller.
+予約を調べる間、電話で待っていただく許可を得ました。/You have permission to pause a call to check a booking.|周りの会話が聞こえないようにします。/Prevent the caller from hearing nearby conversations.
+電話番号の最後が12か21か、間違えないようにします。/You want to make sure the number ends in 12 or 21.|数字を読み上げて確認します。/Read back the digits for confirmation.
+@10|申し訳ございません/I am very sorry|少々お待ちください/Please wait a moment|お待たせいたしました/Thank you for waiting
+注文を間違えてしまい、まずおわびします。/You made an order error and need to apologize first.|迷惑をかけたことをわびます。/Acknowledge the inconvenience.
+これから担当者を呼びます。待ってほしいと伝えます。/You are about to call a colleague over and need the guest to wait.|待つ前のお願いです。/Make the request before the wait.
+担当者が戻り、保留を解除しました。/The colleague is back and you have taken the caller off hold.|待っていただいた後の言葉です。/Acknowledge the time already spent waiting.
+@11|左側から/From the left|右側から/From the right|正面をお客様に向ける/Face the dish toward the guest
+教科書の洋食サービスで、料理を出す側は？/Which side is used for food in the textbook’s Western service?|基本は料理が左、飲み物が右です。/The text pairs food with the left and drinks with the right.
+教科書の洋食サービスで、飲み物を出す側は？/Which side is used to serve drinks in that Western service?|グラスは下の方を持ちます。/Hold the lower part of the glass as you serve.
+盛り付けの向きを確認しました。皿の向きは？/You checked the presentation. How should you orient the plate?|お客様から見て料理が正面になります。/Present the best view to the diner.
+@11|髪をまとめる/Tie hair back|制服を整える/Adjust the uniform|装飾品を外す/Remove jewelry
+長い髪が料理に触れそうです。/Long hair may touch food.|ヘアネットやヘアバンドも使えます。/A hairnet or headband can help.
+上着のボタンが開き、しわもあります。/Your jacket is wrinkled and unbuttoned.|しわを取り、ボタンを全部とめます。/Remove creases and fasten all buttons.
+派手な時計と指輪を着けて出勤しました。/You arrive wearing a flashy watch and ring.|接客では目立つ時計やアクセサリーを避けます。/Avoid conspicuous watches and accessories.
+@11|自分からあいさつする/Greet first|口の両端を上げる/Lift both corners of the mouth|好みに合う飲み物を提案する/Suggest a drink to taste
+入口にお客様が見えました。まだ声をかけられていません。/A diner appears at the entrance and has not spoken yet.|相手の目を見て明るく迎えます。/Make eye contact and greet them warmly.
+自然な笑顔を作る練習です。口と目の動きは？/Practicing a natural smile, what should you do with your mouth and eyes?|目じりも少し下げて優しい表情にします。/Soften the outer corners of your eyes as well.
+魚料理を選んだ方が、合う飲み物を探しています。/A diner wants a drink to accompany their fish.|希望や予算を聞いて料理に合う物を選びます。/Ask preferences and budget before suggesting a pairing.
+@12|皿の上でハの字にする/Angle them apart on the plate|皿の右下にそろえる/Place together at lower right|皿の上側に置く/Set above the plate
+洋食の途中で少し休みます。ナイフとフォークは？/You pause during a Western meal. Where do the knife and fork go?|食事中の合図です。/The angled position signals you are still eating.
+洋食を食べ終わった合図を出します。/Signal you have finished a Western meal.|二本を平行に置きます。/Keep both utensils parallel.
+食事の前にデザート用のスプーンを並べます。/Set the dessert spoon before the meal.|デザート用は皿の向こう側です。/Dessert utensils go beyond the top edge.
+@12|椀盛/Soup course|焼き物/Grilled dish|酢の物/Vinegared dish
+教科書の会席で、前菜のすぐ後に出すのは？/Which Japanese course follows the appetizer in the book?|お造りの前に汁物を出します。/Serve soup before sashimi.
+会席でお造りの次、煮物の前は？/Which course comes between sashimi and simmered food?|火で焼いた料理です。/The next dish is cooked by grilling.
+揚げ物が終わり、ご飯と香の物はまだです。次は？/Fried food is finished. Rice and pickles are still to come. What comes next?|酸味のある料理を出します。/Serve a dish with a tart flavor.
+@13|手洗い/Handwashing|食品を分けて保存/Separate food storage|温度の確認/Check temperature
+トイレから戻り、これから食品を扱います。/You return from the restroom before handling food.|石けんで洗い、施設の手順で消毒します。/Use soap and follow workplace sanitizing procedures.
+生肉とそのまま食べるサラダが同じ容器にあります。防止策は？/Raw meat and ready-to-eat salad share a container. How should this be prevented?|生の肉や魚から他の食品に菌を移さないためです。/Prevent bacteria spreading from raw meat or fish.
+冷蔵庫が十分に冷えているか分かりません。/You are unsure the refrigerator is cold enough.|食品に合った保管環境を守ります。/Maintain suitable storage conditions for the food.
+@13|調理場に確認する/Ask the kitchen|調味料を補充する/Refill condiments|廃棄物を処理する/Dispose of waste
+「このパンにナッツが入っていますか」と聞かれ、表示がありません。/A guest asks about nuts in unlabeled bread.|原材料と混入の可能性を調べます。/Check the ingredients and possible cross-contact.
+開店前にカスターセットの塩が空だと分かりました。/The salt shaker is empty before opening.|清潔な容器に必要な量を入れます。/Use a clean container and replenish the supply.
+閉店後、生ごみが残っています。/There are food scraps after closing.|決められた方法で片付けます。/Use the designated disposal procedure.
+@14|持ち出さない/Keep data on site|火から離す/Keep away from flames|吸い殻を安全に処理する/Dispose of cigarette ends safely
+案内状のために顧客名簿を私物のパソコンに入れ、家で作業したいです。/You want to copy the mailing list onto a personal laptop for home use.|顧客情報の漏えいを防ぎます。/Protect guest information against disclosure.
+ストーブのすぐ横に古い雑誌とシーツがあります。/Old magazines and sheets are beside a heater.|紙や布は燃えやすい物です。/Paper and cloth catch fire easily.
+喫煙所の灰皿を片付けます。/You are clearing ashtrays in the smoking area.|火が残っていないか確認します。/Make sure no embers remain.
+@14|設備の点検/Equipment inspection|整理整頓/Organizing the workspace|資源の再利用/Reusing resources
+客室の冷房から変な音がします。/An air conditioner makes an unusual noise.|異常をすぐ管理者に伝えます。/Report the fault promptly.
+従業員用の通路に備品や書類が積んであります。/Supplies and papers block a staff passage.|お客様に見えない場所も安全にします。/Staff-only areas must also be safe.
+使える箱を捨てずにもう一度使う案を出します。/You propose using sound boxes again instead of throwing them away.|ごみと新しい資源の使用を減らせます。/This cuts waste and demand for new materials.
+@5|一泊二食/One night with two meals|B＆B/Bed and breakfast|オールインクルーシブ/All-inclusive
+「朝と夜の食事を付けたいです。飲み物や体験は別に払います」/I want dinner and breakfast for one night and will pay for drinks and activities separately.|旅館でよくある夕食と朝食のセットです。/A typical inn plan includes dinner and breakfast.
+「朝食だけ付けて、夕食は外で食べます」/I want only breakfast included and will eat dinner out.|ベッドと朝食を組み合わせたプランです。/The rate covers a bed and breakfast.
+「飲み物、軽食、体験もまとめて宿泊料金に入れたいです」/I want drinks, snacks and activities bundled in the room price.|どのサービスまで含むか施設に確認します。/Check exactly which services the package includes.
+@5|ウォークイン/Walk-in|リピーター/Repeat guest|ノーショー/No-show
+初めて来た方が「予約はありません。今夜泊まれますか」と言いました。/A first-time visitor arrives without booking and asks to stay tonight.|空室を調べてから受け付けます。/Check availability before accepting a walk-in.
+「毎年この宿を予約しています。今年で五回目です」/I book this inn every year. This is my fifth visit.|繰り返し利用するお客様です。/The guest has returned several times.
+昨日の予約の方が来ず、連絡もないまま朝になりました。/Yesterday’s booked guest neither appeared nor contacted the hotel overnight.|予約があるのに来ない場合です。/The guest was expected but never arrived.
+@6|オンシーズン/Peak season|オフシーズン/Low season|レベニューマネジメント/Revenue management
+この観光地では大型連休に毎年予約が集中します。この時期は？/Bookings peak every year during long holidays. What is that period called?|稼働率が高くなりやすい時期です。/Occupancy tends to rise in this period.
+毎年観光客が少なく、空室が多い時期を何といいますか。/What is the period with regularly low demand and many vacancies called?|閑散期には需要に合うプランを考えます。/Plan offers suited to quieter months.
+過去の予約を調べて、繁忙期と閑散期の料金を決め、利益を増やす方法は？/Which strategy uses booking history to set seasonal rates and improve profit?|今日の空室は明日の在庫にできません。/An unsold room tonight cannot be carried over to tomorrow.
+@7|ステークホルダー/Stakeholders|自社の強み/Hotel strengths|口コミ/Guest reviews
+旅行者、取引先、株主、従業員、住民をまとめて何といいますか。/What term covers travelers, partners, shareholders, employees and residents?|広報は関係する人たちとの信頼を育てます。/Public relations builds trust with these groups.
+周りの宿にはない貸切温泉を紹介します。何を伝えていますか。/You advertise private baths that nearby inns lack. What are you highlighting?|他の施設との違いが宿を選ぶ理由になります。/A distinctive feature gives guests a reason to book.
+「清掃が丁寧でした」と宿泊後に旅行サイトへ書かれました。これは何ですか。/After checkout a traveler writes that the room was thoroughly cleaned. What is this?|他の旅行者が予約する時の参考になります。/Other travelers may use it when deciding where to book.
+@9|お料理/A meal, politely|ご宿泊/A stay, politely|ございます/Polite form of to be
+「料理」の前に「お」を付けると？/Which expression adds the polite prefix o to ryōri?|名詞の前に「お」を付ける例です。/The prefix goes before the noun.
+泊まることを丁寧に表すため「ご」を使います。/Choose the expression for staying overnight with the prefix go.|「ご宿泊ありがとうございます」と言えます。/You can use this when thanking guests for their stay.
+「朝食会場は二階にあります」の「あります」をさらに丁寧にすると？/Choose a more formal replacement for arimasu when giving the breakfast location.|「二階にございます」と案内します。/Use this formal ending when giving directions.
+@11|爪を整える/Tidy your nails|顔を整える/Attend to facial grooming|靴をきれいにする/Clean your shoes
+手に派手なネイルアートがあり、爪も伸びています。/You have long nails with bright nail art.|派手なマニキュアを避けて短く清潔にします。/Keep nails short and clean and avoid bright polish.
+出勤前にひげと化粧を確認します。どの身だしなみですか。/You check shaving and makeup before a shift. Which grooming area is this?|教科書ではひげをそり、化粧は必要なら自然にします。/The book advises shaving and keeping any makeup natural.
+雨の日に出勤し、足元に泥が付いています。/You arrive in the rain with muddy footwear.|制服だけでなく靴の汚れも落とします。/Remove dirt from footwear as well as clothing.
+@13|予約時の確認/Checking when booking|来店時の再確認/Confirming on arrival|調理場との共有/Informing kitchen staff
+電話で夕食付きの予約を初めて受けます。アレルギーを聞く最初の機会は？/You take the first phone booking with dinner. When can you first ask about allergies?|予約を受ける時に聞いて準備します。/Ask when taking the booking so the team can prepare.
+今日レストランに到着した方に、予約メモの「大豆アレルギー」で間違いないか聞きます。/At the restaurant entrance you ask a guest to confirm a soy allergy in their booking notes.|料理を出す前に最新の情報を確かめます。/Verify current information before serving.
+「魚介類が食べられない」と確認しました。料理を作る人への対応は？/A seafood allergy is confirmed. What should happen with the cooks?|原因となる食品を正確に伝え、接客担当にも共有します。/Tell kitchen and service staff exactly which foods are involved.
+@14|初期消火/Initial fire suppression|避難を優先する/Prioritize evacuation|消防への通報/Call the fire service
+周囲への連絡と避難が進んでいます。訓練を受けた係が安全に消火器で小さな火を消す活動は？/People are alerted and evacuating. What is a trained person safely using an extinguisher on a small fire doing?|避難できる道と安全を確保できる時に限ります。/Only when an escape route and safety are assured.
+火が天井に届きました。消火器を持っている従業員はどうしますか。/Flames have reached the ceiling. What should the staff member with the portable extinguisher prioritize?|無理に消火を続けず、安全な場所へ逃げます。/Stop attempting to fight the fire and get to safety.
+「火事です。住所は…」と119番の相手に伝えています。/You tell the operator at 119 there is a fire and give the address.|場所と状況を詳しく伝えます。/Give the location and conditions clearly.
+@4|先に明細を準備する/Prepare the bill in advance|カードの利用を確認する/Check card acceptance|領収書を渡さない/Do not hand over a receipt
+早朝のバスに間に合うように、前の晩にできる会計の準備は？/A guest has an early bus. What billing preparation can you do the night before?|朝に追加利用を確認し、正確で早い精算をします。/Check any later extras in the morning for fast, accurate billing.
+「このカードで払えますか」と聞かれ、対応する種類が分かりません。/A guest asks about a card brand and you are unsure it is supported.|施設で使える支払い方法を調べます。/Verify supported payment methods.
+支払い後にお客様が「領収書は要りません」とはっきり言いました。教科書の対応は？/After paying, a guest explicitly declines a receipt. What does the book advise?|不要と伝えられた時は無理に渡しません。/Respect the explicit request.
+@1|宿泊日と予約者名を聞く/Ask for stay date and booking name|変更後の人数を確認する/Verify the updated party size|交通手段と到着予定を聞く/Ask about transport and arrival time
+「昨日、部屋に傘を忘れました」という電話です。まだ本人が分かりません。/Someone reports an umbrella left yesterday. You have not identified the caller.|宿泊の記録と照らし合わせます。/Match the details against stay records.
+本人確認の後、「一人増えます」と言われました。部屋の定員を調べる前に何をしますか。/A verified guest adds one person. What number should you establish before checking room capacity?|大人と子どもの合計を確かめます。/Verify the total including children.
+「駅からの送迎をお願いします」と言われました。送迎の時刻を決めるためには？/A guest requests station pickup. How do you decide when to meet them?|列車名と着く時間が分かると準備できます。/The train and arrival time help plan pickup.

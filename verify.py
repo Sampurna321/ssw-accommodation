@@ -19,7 +19,7 @@ with sync_playwright() as p:
  click('cards')
  click('show')
  click('again')
- for i in range(13):
+ for i in range(page.evaluate("days[0].v.length")):
   click('show')
   click('known')
  click('home')
@@ -65,7 +65,7 @@ with sync_playwright() as p:
  click('exam')
  click('begin')
  page.evaluate('run().until=Date.now()-1;tick()')
- check("state.miss.length===36")
+ check("state.miss.length===49")
  click('exam')
  click('begin')
  for i in range(36):
@@ -73,7 +73,35 @@ with sync_playwright() as p:
   click('next')
  click('submit')
  check("document.body.innerText.includes('Practice pass')")
- check("state.miss.length===0")
+ check("state.miss.length===49")
+ check('state.history.length===3')
+ check('state.papers.length===0')
+ click('exam')
+ check("document.body.innerText.includes('Exam history')")
+ click('begin')
+ ids=page.evaluate('run().ids')
+ check('run().ids.every(k=>!state.last.ids.includes(k))')
+ page.reload()
+ click('exam')
+ click('resume')
+ assert ids==page.evaluate('run().ids')
+ click('miss')
+ click('retry')
+ for i in range(49):
+  click('pick1')
+  click('next')
+ check('state.miss.length===0')
+ # Simulate an older student with six questions saved mid-lesson.
+ page.evaluate("""localStorage.setItem(key,JSON.stringify({done:1,miss:['0-2'],runs:{1:{
+   ids:Array.from({length:6},(_,i)=>'1-'+i),orders:Array.from({length:6},()=>[3,2,1]),
+   pos:3,answers:{0:1,1:1,2:1}}}}))""")
+ page.reload()
+ click('open1')
+ check("run().pos===3 && run().answers[2]===1 && run().orders[0][0]===3")
+ check("run().ids.length===days[1].q.length && state.done===1 && state.miss[0]==='0-2'")
  assert not errors,errors
  print('Passed all days, mobile width, flashcards, search, saved progress, toggles, review, mock navigation, scoring and timeout.')
  b.close()
+
+
+
