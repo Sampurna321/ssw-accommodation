@@ -1,0 +1,56 @@
+@5|一泊二食/One night with two meals|素泊まり/Room only|朝食付き/Bed and breakfast
+旅館で夕食と朝食を楽しみたいお客様に合うのは？/What suits a guest who wants dinner and breakfast at a ryokan?|夕食と翌朝の朝食が付きます。/It includes dinner and the next morning’s breakfast.
+食事は全部外で食べるので、部屋だけ借りたいお客様に合うのは？/What suits a guest who eats every meal out and needs only a room?|食事は料金に入りません。/Meals are not in the rate.
+夜は外で食べ、朝だけホテルで食べたいお客様に合うのは？/What suits a guest who dines out but eats in the hotel in the morning?|朝の食事だけが付きます。/Only the morning meal is included.
+@5|早期割引/Early booking discount|直前割引/Last-minute discount|連泊割引/Multi-night discount
+3か月前までに予約した人を安くするプランは？/Which plan gives a lower price for booking three months ahead?|早く予約が入ると計画しやすくなります。/Early bookings make planning easier.
+今日の空室を売るため、当日の料金を下げる方法は？/Which method lowers today’s rate to sell empty rooms?|空室のままより売上が増えます。/It earns more than leaving rooms empty.
+4泊以上するお客様の料金を安くする方法は？/Which method lowers the rate for stays of four nights or more?|長く泊まってもらうためのプランです。/It encourages longer stays.
+@5|家族旅行/Family travel|ビジネス利用/Business use|記念日の旅行/Anniversary trip
+子ども用の食器や低いベッドを用意するプランは、何に合いますか。/Child tableware and low beds suit what kind of stay?|小さい子どもと安心して泊まれます。/Families can stay comfortably with small children.
+机、速いWi-Fi、早い朝食を用意するプランは、何に合いますか。/A desk, fast Wi-Fi and early breakfast suit what kind of stay?|仕事をする人に便利です。/These help people who are working.
+部屋に花とケーキを用意するプランは、何に合いますか。/Flowers and a cake in the room suit what kind of stay?|特別な日をお祝いします。/It celebrates a special day.
+@5|旅行会社/Travel agency|宿の公式サイト/Hotel’s own website|予約なしの来館/Walk-in visit
+店で旅行の相談をし、交通と宿を一緒に予約してもらうのは？/Where do travelers get advice and have transport and rooms booked together?|宿は会社に手数料を払います。/The hotel pays the agency a commission.
+宿が自分で作ったページから、お客様が直接予約するのは？/Where do guests book directly on a page made by the hotel?|仲介の手数料を減らせます。/It can reduce agency commission.
+夜、お客様が突然フロントに来て「今日泊まれますか」と聞くのは？/What is it when someone suddenly comes to the desk asking for a room tonight?|空室と料金を確認して答えます。/Check vacancy and rate, then answer.
+@5|地元の祭りを見る宿泊プラン/Stay with a local festival visit|農業を体験するプラン/Farm experience plan|温泉でゆっくり休むプラン/Relaxing hot spring plan
+この町の行事を楽しみたいお客様に勧めるのは？/What do you suggest to a guest who wants to enjoy town events?|日程と場所を確認して案内します。/Check the date and place first.
+自分で野菜を取ってみたいお客様に勧めるのは？/What do you suggest to a guest who wants to pick vegetables?|地域の農家と協力して作れます。/It can be made with local farmers.
+仕事で疲れ、何もしないで休みたいお客様に勧めるのは？/What do you suggest to a tired guest who just wants to rest?|予定が少なく、静かに過ごせます。/It has few activities and is quiet.
+@6|50％/50%|70％/70%|90％/90%
+使える部屋は60室です。30室売れました。客室稼働率は？/There are 60 rooms available and 30 sold. What is occupancy?|30÷60＝0.5です。/30 ÷ 60 = 0.5.
+使える部屋は40室です。28室売れました。客室稼働率は？/There are 40 rooms available and 28 sold. What is occupancy?|28÷40＝0.7です。/28 ÷ 40 = 0.7.
+使える部屋は50室です。45室売れました。客室稼働率は？/There are 50 rooms available and 45 sold. What is occupancy?|45÷50＝0.9です。/45 ÷ 50 = 0.9.
+@6|9,000円/¥9,000|11,000円/¥11,000|15,000円/¥15,000
+20室売れ、客室の売上は180,000円です。ADRは？/20 rooms sold for ¥180,000. What is ADR?|180,000÷20＝9,000です。/180,000 ÷ 20 = 9,000.
+30室売れ、客室の売上は330,000円です。ADRは？/30 rooms sold for ¥330,000. What is ADR?|330,000÷30＝11,000です。/330,000 ÷ 30 = 11,000.
+8室売れ、客室の売上は120,000円です。ADRは？/8 rooms sold for ¥120,000. What is ADR?|120,000÷8＝15,000です。/120,000 ÷ 8 = 15,000.
+@6|料金を上げることを検討する/Consider raising the rate|割引や特典を検討する/Consider a discount or perk|過去の予約を調べる/Study past bookings
+来週は花火大会で、予約が急に増えています。料金の考え方は？/A fireworks festival next week brings a rush of bookings. What about the rate?|需要が高い時期です。/Demand is high.
+雨の多い時期の平日で、空室がたくさんあります。料金の考え方は？/It is a rainy-season weekday with many vacancies. What about the rate?|お客様が選ぶ理由を作ります。/Give guests a reason to choose you.
+来年のいつ忙しくなるか予想したいです。最初にすることは？/You want to predict next year’s busy times. What do you do first?|去年の同じ時期の数字が役に立ちます。/Figures from the same period last year help.
+@7|多言語ページ/Multilingual page|写真の更新/Updating photos|地図とアクセス/Map and directions
+日本語が読めない旅行者のために、サイトに作る物は？/What do you add to the site for travelers who cannot read Japanese?|料金や決まりも正しく訳します。/Translate rates and rules accurately too.
+改装した部屋なのに、サイトは古い部屋のままです。何が必要ですか。/The room was renovated but the site shows the old one. What is needed?|今の様子と違うと苦情になります。/A mismatch leads to complaints.
+「駅からどう行きますか」という質問が多いです。何を載せますか。/Many people ask how to come from the station. What do you post?|歩く時間やバスの番号も書きます。/Include walking time and bus numbers.
+@7|お礼を書いて返事をする/Reply with thanks|おわびと改善を伝える/Apologize and explain improvements|個人情報を消して対応する/Remove the personal data and respond
+口コミに「朝食がおいしかった」と書かれました。/A review says “breakfast was delicious”.|うれしい言葉には感謝を伝えます。/Thank guests for kind words.
+口コミに「部屋のエアコンがうるさかった」と書かれました。/A review says “the air conditioner was noisy”.|言い訳をせず、直したことも伝えます。/Do not make excuses, and explain what was fixed.
+SNSのコメントに、他のお客様の電話番号が書かれています。/A comment on social media shows another guest’s phone number.|見える状態のままにしません。/Do not leave it visible.
+@7|ハッシュタグ/Hashtag|投稿時間/Posting time|写真の許可/Photo permission
+#を付けた言葉で、同じ話題の投稿を探しやすくする物は？/What uses # to make posts on a topic easy to find?|宿の名前や地名を使えます。/Use the inn’s name or place names.
+見る人が多い夜に投稿するとき、考えていることは？/What are you considering when you post in the evening, when more people look?|曜日や時間で反応が変わります。/Response changes by day and hour.
+料理の写真にお客様の顔が写っています。載せる前に必要な物は？/A guest’s face is in a food photo. What do you need before posting?|本人に確認しないで載せません。/Never post without asking the person.
+@7|観光協会/Tourism association|従業員/Employees|取引先/Suppliers
+地域全体の観光を広めるために、宿が協力する団体は？/Which group does a hotel work with to promote the whole area?|地域の行事も一緒に知らせます。/Local events are promoted together.
+宿で働く人たちを何といいますか。/What do you call the people who work at the hotel?|働く人も大切な関係者です。/Workers are important stakeholders too.
+食材やタオルを宿に売る会社を何といいますか。/What do you call firms that sell food or towels to the hotel?|注文の数や届く日を確認します。/Check order quantities and delivery dates.
+@7|館内の案内/Hotel information|周辺の案内/Local area information|予約の条件/Booking terms
+大浴場の時間やWi-Fiの使い方は、サイトのどこに書きますか。/Where on the site do bath hours and Wi-Fi details belong?|泊まる人が建物の中で使う情報です。/Guests use it inside the building.
+近くの神社や食堂は、サイトのどこに書きますか。/Where on the site do nearby shrines and diners belong?|宿の外で楽しめる場所です。/These are places to enjoy outside.
+キャンセル料や支払い方法は、サイトのどこに書きますか。/Where on the site do cancellation fees and payment methods belong?|予約する前に読めるようにします。/Guests must be able to read it before booking.
+@6|需要/Demand|売上/Sales|利益/Profit
+「泊まりたい人がどれぐらいいるか」を表す言葉は？/Which word means how many people want to stay?|季節や行事で変わります。/It changes with seasons and events.
+部屋や食事を売って受け取ったお金の合計は？/What is the total money received from selling rooms and meals?|まだ費用を引いていない金額です。/Costs have not been taken off yet.
+受け取ったお金から、人件費や材料費を引いて残る物は？/What remains after wages and materials are taken off?|割引が多すぎると減ることがあります。/Too many discounts can reduce it.

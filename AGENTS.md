@@ -6,7 +6,7 @@
 
 ## Project
 
-宿泊１号 • 15 days of bilingual exam practice for N3–N4 learners. Static HTML/CSS/JS. Run python -m http.server, no build needed. Test with node test.js.
+宿泊１号 • 14 days and 10 mock exams of bilingual exam practice for N3–N4 learners. Static HTML/CSS/JS. Run python -m http.server, no build needed. Test with node test.js.
 
 ## Rules
 

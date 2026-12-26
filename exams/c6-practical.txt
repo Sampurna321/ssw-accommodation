@@ -1,0 +1,56 @@
+@2|予約の人数を直して料金を説明する/Update the party size and explain the rate|別の宿を紹介する/Suggest another hotel|部屋の変更を提案する/Offer a different room
+2名の予約に3名で来ました。部屋は3名まで泊まれます。どうしますか。/A booking for two arrives as three. The room holds three. What do you do?|食事と寝具の数も変えます。/Change meals and bedding numbers too.
+予約のない人が来ましたが、今日は全室満室です。どうしますか。/Someone without a booking arrives and every room is full. What do you do?|断るだけでなく、助けになる情報を伝えます。/Give helpful information rather than only refusing.
+禁煙の部屋を予約した人が、喫煙の部屋に入っています。禁煙の部屋は空いています。/A guest booked non-smoking but was put in a smoking room. A non-smoking one is free.|謝って、予約どおりの部屋にします。/Apologize and provide the booked type.
+@4|2,000円/¥2,000|3,500円/¥3,500|500円/¥500
+会計は8,000円です。10,000円を受け取りました。お釣りは？/The bill is ¥8,000 and you receive ¥10,000. What is the change?|10,000−8,000＝2,000です。/10,000 − 8,000 = 2,000.
+会計は16,500円です。20,000円を受け取りました。お釣りは？/The bill is ¥16,500 and you receive ¥20,000. What is the change?|20,000−16,500＝3,500です。/20,000 − 16,500 = 3,500.
+会計は14,500円です。15,000円を受け取りました。お釣りは？/The bill is ¥14,500 and you receive ¥15,000. What is the change?|15,000−14,500＝500です。/15,000 − 14,500 = 500.
+@3|タオルを2枚届ける/Deliver 2 towels|タオルを3枚届ける/Deliver 3 towels|枚数をもう一度聞く/Ask the number again
+「305号室です。タオルを2枚ください」と電話がありました。どうしますか。/A caller says “Room 305. Two towels, please.” What do you do?|部屋番号と枚数を復唱してから行きます。/Repeat the room and number before going.
+3人の部屋です。「一人に1枚ずつください」と言われました。どうしますか。/A room of three asks for one towel each. What do you do?|1枚×3人です。/It is 1 towel × 3 people.
+「タオルを…枚ください」と、数だけ聞こえませんでした。どうしますか。/You hear “towels please” but miss the number. What do you do?|想像で決めないで確認します。/Check rather than guess.
+@9|左のエレベーターを案内する/Point to the elevator on the left|右の階段を案内する/Point to the stairs on the right|外の道を案内する/Explain the way outside
+ベビーカーのお客様が5階に行きます。左にエレベーター、右に階段があります。/A guest with a stroller goes to the fifth floor. A lift is left and stairs are right.|階段は危なくて大変です。/Stairs would be dangerous and hard.
+エレベーターは点検中です。元気なお客様が2階に行きます。階段は右です。/The lift is under inspection. A fit guest goes to the second floor. Stairs are right.|点検中の設備は使えません。/Equipment under inspection cannot be used.
+お客様が歩いて駅に行きたいと言っています。/A guest wants to walk to the station.|地図を見せて目印も伝えます。/Show a map and mention landmarks.
+@13|料理を出さずに調理場へ確認する/Hold the dish and check with the kitchen|別の料理を提案する/Suggest another dish|そのまま提供する/Serve it as it is
+えびアレルギーのお客様に出すスープの材料が分かりません。/You do not know what is in the soup for a guest with a shrimp allergy.|分からないまま出しません。/Never serve when unsure.
+メニューのグラタンに乳が入っています。乳アレルギーのお客様が選ぼうとしています。/The gratin contains milk and a guest with a milk allergy is about to choose it.|食べられる料理を一緒に探します。/Help them find something safe.
+アレルギーのないお客様の注文です。料理も正しく、確認も終わりました。/The guest has no allergies, the dish is correct and checks are done.|温かいうちに出します。/Serve it while it is hot.
+@10|すぐに部屋を見に行く/Go and check the room at once|隣の部屋に静かにするよう伝える/Ask the next room to be quiet|時間を伝えて謝る/Apologize and give a time
+「天井から水が落ちています」と電話がありました。/A caller says “water is dripping from the ceiling”.|設備の担当者にも連絡します。/Contact maintenance as well.
+夜中に「隣の音楽がうるさくて眠れません」と電話がありました。原因も確認しました。/At night a caller cannot sleep because of music next door, and you have confirmed it.|誰が言ったかは伝えません。/Do not reveal who complained.
+「料理がまだ来ません」と言われました。調理場は「あと5分」と言っています。/A guest says the food has not come. The kitchen says five more minutes.|どれぐらい待つか分かると安心します。/Knowing the wait reassures guests.
+@11|左から出す/Serve from the left|右から出す/Serve from the right|中央に置く/Place it in the centre
+教本の洋食サービスです。肉料理の皿を出します。/In the textbook’s Western service you serve the meat dish.|教本では料理は左から出します。/In the textbook food comes from the left.
+教本の洋食サービスです。ワインを注ぎます。/In the textbook’s Western service you pour wine.|グラスは客席の右側にあります。/Glasses are on the guest’s right.
+4人が一緒に食べる大きいサラダを、1皿だけ出します。/You serve one large salad for four people to share.|全員の手が届く所に置きます。/Put it where everyone can reach.
+@12|箸の向きを直す/Fix the chopsticks’ direction|ご飯と汁物を入れ替える/Swap the rice and soup|フォークとナイフを入れ替える/Swap the fork and knife
+和食の配膳で、箸の先が右を向いています。/In a Japanese setting the chopstick tips point right.|先を左に向けて置きます。/The tips should point left.
+和食の配膳で、左手前にみそ汁、右手前にご飯があります。/In a Japanese setting miso soup is front left and rice is front right.|ご飯が左、汁物が右です。/Rice goes left and soup right.
+洋食の配膳で、皿の右にフォーク、左にナイフがあります。/In a Western setting the fork is right of the plate and the knife left.|フォークは左、ナイフは右です。/The fork goes left and the knife right.
+@14|歩けるか聞き、けがを確認する/Ask if they can walk and check for injury|動かさずに119番に電話する/Do not move them and call 119|体を冷やし、水分を勧める/Cool them down and offer fluids
+お客様が廊下で軽く転びましたが、普通に話しています。/A guest had a minor fall in the corridor and is talking normally.|元気に見えても後で痛むことがあります。/Pain can appear later even if they seem fine.
+お客様が階段から落ち、頭から血が出て返事がありません。/A guest fell down the stairs, is bleeding from the head and does not respond.|動かすと悪くなることがあります。/Moving them could make it worse.
+露天風呂の後で少し暑いと言っています。意識は普通で、自分で飲めます。/After the outdoor bath a guest feels too hot, is fully alert and can drink.|涼しい場所で休んでもらいます。/Let them rest somewhere cool.
+@5|昼食と温泉の日帰りプラン/Day plan with lunch and hot spring|朝食が早いプラン/Plan with early breakfast|静かな離れの部屋/Quiet detached room
+近くに住む人が、泊まらずに半日ゆっくりしたいと言っています。/A local resident wants to relax for half a day without staying.|宿泊しない人も利用できます。/People can use it without staying.
+お客様は朝6時半のバスに乗ります。食事をしてから出たいです。/A guest takes a bus at 6:30 am and wants to eat first.|出発の時刻に合わせて選びます。/Choose it to match the departure time.
+他のお客様の声が気になるので、離れた場所がよいと言っています。/A guest is bothered by voices and prefers somewhere apart.|本館から離れた部屋を勧めます。/Offer a room away from the main building.
+@6|6,000円/¥6,000|8,400円/¥8,400|4,500円/¥4,500
+ADRが10,000円、客室稼働率が60％です。RevPARは？/ADR is ¥10,000 and occupancy is 60%. What is RevPAR?|10,000×0.6＝6,000です。/10,000 × 0.6 = 6,000.
+ADRが12,000円、客室稼働率が70％です。RevPARは？/ADR is ¥12,000 and occupancy is 70%. What is RevPAR?|12,000×0.7＝8,400です。/12,000 × 0.7 = 8,400.
+使える部屋は40室、客室の売上は180,000円です。RevPARは？/There are 40 rooms available and room revenue is ¥180,000. What is RevPAR?|180,000÷40＝4,500です。/180,000 ÷ 40 = 4,500.
+@7|正しい情報に直して知らせる/Correct it and announce the change|投稿する前に上司に確認する/Check with your supervisor before posting|予約ページの場所を教える/Show where the booking page is
+SNSに載せた夕食の時間が間違っていました。もう見た人がいます。/The dinner time on your post was wrong and people have seen it.|消すだけでは、見た人に伝わりません。/Deleting alone does not reach those who saw it.
+新しい割引の投稿を書きました。内容が正しいか自信がありません。/You wrote a post about a new discount and are unsure it is right.|間違えると、多くの人に影響します。/A mistake affects many people.
+投稿を見た人が「どこから予約できますか」と聞いています。/Someone who saw your post asks “where can I book?”|リンクを付けて返事をします。/Reply with a link.
+@8|言葉を止めて道を譲る/Pause and make way|立ち上がってあいさつする/Stand up and greet them|静かな声で話す/Speak in a low voice
+廊下で同僚と話していると、お客様が通ります。/You are talking with a colleague in the corridor when a guest passes.|お客様を優先し、会釈もします。/Put the guest first and bow lightly.
+フロントで座って書類を書いていると、お客様が来ました。/You are seated writing at the desk when a guest comes.|作業を止めて迎えます。/Stop your work and welcome them.
+夜遅く、客室の前で仕事の連絡をする必要があります。/Late at night you must talk about work near guest rooms.|休んでいるお客様に気をつけます。/Be considerate of resting guests.
+@14|通路を片付ける/Clear the passage|元栓を閉めて担当者を呼ぶ/Shut the main valve and call staff|扉を閉めて火を広げない/Close the door to contain the fire
+非常階段に使わない椅子が置いてあります。/Unused chairs are stored on the emergency stairs.|避難の道に物を置いてはいけません。/Never put things on an escape route.
+調理場でガスのにおいがします。火は使っていません。/You smell gas in the kitchen and no flame is lit.|電気のスイッチにも触りません。/Do not touch electric switches either.
+部屋で火事があり、中の人は全員逃げました。廊下に出るときは？/A room is on fire and everyone is out. What do you do as you leave?|煙と火が広がるのを遅くします。/It slows smoke and flames.

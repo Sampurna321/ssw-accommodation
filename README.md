@@ -2,9 +2,11 @@
 
 [Start Day 1](https://sampurna321.github.io/ssw-accommodation/)
 
-A mobile-friendly 15-day Japanese and English course for the accommodation SSW 1 exam. The app uses original practice questions. It has no accounts. Use the same browser and device to retain progress. Clearing site data erases it.
+A mobile-friendly 14-day Japanese and English course for the accommodation SSW 1 exam. The app uses original practice questions. It has no accounts. Use the same browser and device to retain progress. Clearing site data erases it.
 
-Days 1–14 include 207 workplace and knowledge questions and 153 vocabulary questions. Day 15 uses a separate pool of 108 items. Three 36-question papers cover the full pool, then the app creates a new mix. Consecutive papers share no question IDs. The exam history keeps both section scores. The six knowledge questions per chapter are a practice design choice.
+Every day has the same steps: read a work story and eight key ideas (`reading.txt`), learn the words, then practice. All days are open from the start.
+
+Days 1–14 include 207 workplace and knowledge questions and 153 vocabulary questions. Ten mock exams have 36 questions each, 360 in total, and no question is in two exams. Students can take any exam at any time. Each exam has 30 theory questions (six per chapter, a practice design choice) and 6 practical questions.
 
 ## Textbook coverage
 
@@ -26,7 +28,7 @@ The supplied December 2024 宿泊分野 学習用テキスト stays outside this
 | 12 | 25 | 57–61 | Japanese and Western meals, placement and course order |
 | 13 | 28 | 62–66 | Allergy risks, opening, closing, sanitation and terminology |
 | 14 | 32 | 68–75 | Emergencies, guest safety, privacy, health, facilities and sustainability |
-| 15 | 36 per exam | All | Rotating timed mocks with independent section scores |
+| Mock exams 1–10 | 36 each | All | Timed, 60 minutes, separate section scores |
 
 ## References
 
@@ -34,5 +36,5 @@ The supplied December 2024 宿泊分野 学習用テキスト stays outside this
 
 ## Maintenance
 
-Read AGENTS.md and HANDOFF.md before editing. Serve with `python -m http.server`. No runtime dependencies. Use `python build.py` after content changes and commit data.js. See memory-bank/techContext.md for test and deployment commands.
+Read AGENTS.md and HANDOFF.md before editing. Serve with `python -m http.server`. No runtime dependencies. Use `python build.py` after content changes and commit data.js. `app.js`, `style.css`, `furigana.py`, `test.js` and `verify.py` are the same files as in the warehouse course (`倉庫/1号`). After changing one, copy it there and test both. Course settings are in `site.js`. See memory-bank/techContext.md for test and deployment commands.
 

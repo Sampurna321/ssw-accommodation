@@ -1,0 +1,56 @@
+@8|いってらっしゃいませ/Have a good day out|お帰りなさいませ/Welcome back|ごゆっくりお過ごしください/Please enjoy your stay
+宿泊中のお客様が観光に出かけます。何と言いますか。/A staying guest goes out sightseeing. What do you say?|出かけるお客様を送る言葉です。/It is said to guests going out.
+観光から戻ったお客様に、何と言いますか。/What do you say to a guest returning from sightseeing?|泊まっているお客様を迎える言葉です。/It welcomes back a staying guest.
+部屋の案内が終わり、出るときに何と言いますか。/You finish showing the room. What do you say as you leave?|くつろいでほしい気持ちを伝えます。/It wishes them a relaxing time.
+@8|ありがとうございました/Thank you very much|申し訳ございません/We are very sorry|おめでとうございます/Congratulations
+チェックアウトが終わり、お客様が帰ります。何と言いますか。/Checkout is done and the guest leaves. What do you say?|利用してもらった感謝を伝えます。/It thanks them for staying.
+頼まれたタオルを届けるのを忘れていました。何と言いますか。/You forgot to deliver the towels a guest asked for. What do you say?|まず謝り、すぐに届けます。/Apologize first, then deliver at once.
+お客様が「今日は結婚記念日です」と言いました。何と言いますか。/A guest says it is their wedding anniversary. What do you say?|お祝いの気持ちを伝えます。/It shares in the celebration.
+@8|背筋を伸ばす/Straighten your back|笑顔で目を見る/Smile and make eye contact|言葉の後にお辞儀をする/Bow after speaking
+立っているとき、背中が丸くなっています。どう直しますか。/Your back is rounded as you stand. How do you fix it?|頭から足まで真っすぐに立ちます。/Stand straight from head to foot.
+正しい言葉で話しても、顔が怖いと言われました。どう直しますか。/Your words are right but your face looks stern. How do you fix it?|明るい表情で安心してもらえます。/A bright face puts guests at ease.
+頭を下げながら話すので、声が聞こえにくいです。どう直しますか。/You speak while bowing and are hard to hear. How do you fix it?|先に言葉を言うと、はっきり伝わります。/Speaking first is clearer.
+@8|会釈/Light bow|普通礼/Standard bow|最敬礼/Deep bow
+廊下でお客様とすれ違うときに合うお辞儀は？/Which bow suits passing a guest in the corridor?|軽く15度ぐらい体を倒します。/Lean lightly, about 15 degrees.
+フロントで到着したお客様を迎えるときに合うお辞儀は？/Which bow suits welcoming an arriving guest at reception?|30度ぐらい体を倒します。/Lean about 30 degrees.
+大きな失敗を深く謝るときに合うお辞儀は？/Which bow suits a deep apology for a serious mistake?|45度ぐらい体を倒します。/Lean about 45 degrees.
+@9|召し上がる/To eat, respectful|ご覧になる/To look, respectful|お休みになる/To sleep, respectful
+お客様が夕食を「食べる」。尊敬語は？/A guest “eats” dinner. What is the respectful verb?|お客様の食べる動作を高めます。/It honors the guest’s eating.
+お客様が館内図を「見る」。尊敬語は？/A guest “looks at” the map. What is the respectful verb?|お客様の見る動作を高めます。/It honors the guest’s looking.
+お客様が部屋で「寝る」。尊敬語は？/A guest “sleeps” in the room. What is the respectful verb?|お客様の寝る動作を高めます。/It honors the guest’s sleeping.
+@9|拝見します/I look at it, humble|いただきます/I receive it, humble|伺います/I ask or visit, humble
+お客様のチケットを自分が「見る」。謙譲語は？/You “look at” a guest’s ticket. What is the humble form?|自分の見る動作を低く言います。/It lowers your own act of looking.
+お客様から書類を「もらう」。謙譲語は？/You “receive” a document from a guest. What is the humble form?|自分のもらう動作を低く言います。/It lowers your own act of receiving.
+お客様に希望を「聞く」。謙譲語は？/You “ask” a guest about their wishes. What is the humble form?|「お話を聞く」と「訪ねる」の両方に使います。/It works for both asking and visiting.
+@9|どなた様ですか/May I ask who you are?|こちらへどうぞ/This way, please|少々お待ちください/Please wait a moment
+「誰ですか」を丁寧に言うと？/How do you say “who are you?” politely?|「誰」は失礼に聞こえます。/Plain “dare” sounds rude.
+「こっちに来て」を丁寧に言うと？/How do you say “come here” politely?|手のひらで方向を示します。/Show the direction with your palm.
+「ちょっと待って」を丁寧に言うと？/How do you say “hang on” politely?|待つ理由も短く伝えます。/Briefly explain why they must wait.
+@9|段差を知らせる/Warn about the step|荷物を持つか聞く/Offer to carry the bags|エレベーターに案内する/Guide them to the elevator
+お客様を案内しています。先に小さい階段が1段あります。/You are guiding a guest and there is one small step ahead.|「足元にお気をつけください」と言います。/Say “please watch your step”.
+お客様が両手に大きいかばんを持っています。/A guest is holding large bags in both hands.|勝手に取らず、先に聞きます。/Ask first and do not just take them.
+足が痛いお客様が3階の部屋に行きます。/A guest with a sore leg is going to the third floor.|階段を使わない道を選びます。/Choose the way without stairs.
+@9|筆談/Writing messages|ゆっくり簡単な日本語で話す/Speak slowly in simple Japanese|声で周りの様子を伝える/Describe the surroundings aloud
+耳が聞こえないお客様が、紙に書いてほしいと言っています。/A deaf guest asks you to write things down.|本人が希望する方法に合わせます。/Use the method the guest prefers.
+日本語を勉強中のお客様が「少し分かります」と言っています。/A guest studying Japanese says “I understand a little”.|短い文で話し、理解できたか確認します。/Use short sentences and check understanding.
+目が見えないお客様を、希望を聞いて席まで案内します。/After asking what help they want, you guide a blind guest to a seat.|段差や椅子の位置を言葉で伝えます。/Tell them about steps and the chair’s position.
+@10|お電話ありがとうございます/Thank you for calling|お電話が遠いようです/The line seems faint|お電話を代わりました/I have taken over the call
+外からの電話に出て、最初に言う言葉は？/What do you say first when answering an outside call?|次にホテルの名前を言います。/Then give the hotel’s name.
+相手の声が小さくて聞こえません。丁寧に伝える言葉は？/You cannot hear the caller. How do you say so politely?|相手の声が小さいと責めない言い方です。/It avoids blaming the caller for a quiet voice.
+同僚から電話を受け取り、話し始めます。最初に言う言葉は？/A colleague passes you a call. What do you say first?|その後に自分の名前を言います。/Then give your name.
+@10|相手の名前/Caller’s name|折り返しの番号/Callback number|電話を受けた時刻/Time of the call
+伝言メモで、誰からの電話か分かるように書くことは？/On a message note, what shows who called?|会社名も聞いておきます。/Ask for the company name too.
+伝言メモで、同僚が電話をかけ直すために必要なことは？/On a message note, what does your colleague need to call back?|数字は必ず復唱します。/Always repeat the digits.
+伝言メモで、何時の連絡かを示すことは？/On a message note, what shows when the call came in?|急いで返事が必要か判断できます。/It helps judge how urgent a reply is.
+@10|最後まで話を聞く/Listen to the end|事実を確認する/Check the facts|解決の方法を伝える/Explain the solution
+怒っているお客様が話しています。最初に大切なことは？/An angry guest is speaking. What matters first?|途中で「でも」と言いません。/Do not interrupt with “but”.
+お客様の話を聞いて謝りました。原因を知るためにすることは？/You have listened and apologized. What do you do to find the cause?|いつ、どこで、何があったか調べます。/Find out when, where and what happened.
+上司と相談し、部屋を替えることに決めました。次にすることは？/You and your supervisor decide to change the room. What is next?|何をいつまでにするか説明します。/Explain what will be done and by when.
+@10|別の部屋を用意する/Prepare another room|料理を作り直す/Remake the dish|部屋を掃除し直す/Clean the room again
+シャワーのお湯が出ず、今日は直せません。/The shower has no hot water and cannot be fixed today.|泊まれる状態の部屋に移ってもらいます。/Move the guest to a usable room.
+注文と違う料理をお客様に出しました。/You served a dish the guest did not order.|すぐに謝り、正しい料理を出します。/Apologize at once and serve the right dish.
+部屋に着いたお客様が、床に髪の毛があると言っています。/A guest arriving in the room reports hair on the floor.|謝って、すぐに担当者を呼びます。/Apologize and call staff right away.
+@8|制服にしわがない/Uniform has no creases|名札が見える/Name badge is visible|香水を強く付けない/Wear no strong perfume
+仕事の前にアイロンをかけるのは、何のためですか。/Why do you iron your clothes before work?|清潔で信頼できる印象になります。/It looks clean and trustworthy.
+上着で胸の札が隠れています。直すと、どうなりますか。/Your jacket hides the badge on your chest. What is the result of fixing it?|お客様が名前を確認できます。/Guests can check your name.
+料理やお客様の気分を邪魔しないため、気をつけることは？/What do you take care of so as not to spoil food or bother guests?|強いにおいは食事の香りを消します。/Strong scents hide the aroma of food.

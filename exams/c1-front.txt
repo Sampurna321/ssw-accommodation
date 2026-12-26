@@ -1,0 +1,56 @@
+@1|トリプル/Triple room|シングル/Single room|コネクティングルーム/Connecting rooms
+友人3人で一つの部屋に泊まりたいと言っています。/Three friends want to share one room.|3人用の部屋です。/It is a room for three people.
+出張のお客様が一人で泊まります。/A business traveler is staying alone.|1人用のベッドが一つあります。/It has one bed for one person.
+家族6人が、中のドアでつながった2部屋を希望しています。/A family of six wants two rooms joined by an inside door.|廊下に出ずに行き来できます。/Guests can move between rooms without using the corridor.
+@1|予約番号/Booking number|到着予定時刻/Estimated arrival time|食物アレルギー/Food allergy
+同じ名前のお客様が二人います。予約を見分けるために聞くことは？/Two guests have the same name. What do you ask to tell the bookings apart?|番号は予約ごとに違います。/Each booking has a different number.
+夕食の準備と受付の人数を決めるために聞くことは？/What do you ask to plan dinner preparation and reception staff?|遅れる場合の連絡もお願いします。/Also ask guests to call if they will be late.
+料理の材料を変える必要があるか知るために聞くことは？/What do you ask to learn whether ingredients must change?|予約のときに確認して調理場に伝えます。/Check at booking and tell the kitchen.
+@1|予約を受ける前に空室を調べる/Check vacancies before accepting|予約内容を復唱する/Repeat the booking back|確認メールを送る/Send a confirmation email
+電話で「来週の土曜日に泊まりたい」と言われました。最初にすることは？/A caller wants to stay next Saturday. What do you do first?|満室なら予約を受けられません。/You cannot accept if the hotel is full.
+名前、日付、人数を全部聞きました。電話を切る前にすることは？/You have the name, date and party size. What do you do before the call ends?|聞き間違いを防ぎます。/It prevents mishearing.
+電話での予約が終わりました。内容を文字で残すためにすることは？/The phone booking is done. How do you leave a written record for the guest?|日付や料金をお客様も確認できます。/The guest can check the date and rate too.
+@1|チェックイン前/Before check-in|滞在中/During the stay|チェックアウト後/After checkout
+予約の変更やキャンセルを受けるのは、主にいつですか。/When are booking changes and cancellations mainly handled?|到着する前の予約業務です。/It is booking work before arrival.
+タオルの追加や観光の質問に答えるのは、主にいつですか。/When do you mainly handle extra towels and sightseeing questions?|泊まっているお客様を手伝います。/You are helping guests who are staying.
+部屋に残った忘れ物を記録するのは、主にいつですか。/When do you mainly record items left in the room?|お客様が帰った後に部屋を確認します。/Rooms are checked after guests leave.
+@2|宿泊者名簿/Guest register|ルームキー/Room key|館内図/Hotel map
+チェックインで、お客様に氏名と住所を書いてもらう物は？/What do guests fill in with their name and address at check-in?|法律で必要な記録です。/The law requires this record.
+手続きが終わり、部屋に入るために渡す物は？/What do you hand over so the guest can enter the room?|部屋番号は周りに聞こえないように伝えます。/Do not let others hear the room number.
+大浴場やレストランの場所を見せながら説明する物は？/What do you show while explaining where the bath and restaurant are?|非常口も一緒に説明します。/Explain the emergency exits as well.
+@2|荷物を預かる/Store the luggage|予約名をもう一度聞く/Ask for the booking name again|部屋へ案内する/Show them to the room
+12時に着いたお客様です。部屋は15時からです。観光に行きたいと言っています。/A guest arrives at 12:00, but rooms open at 15:00. They want to sightsee.|引換札を渡すと間違いを防げます。/A claim tag helps prevent mix-ups.
+画面に予約が見つかりません。/You cannot find the booking on screen.|違う名前で予約した可能性もあります。/It may be under another name.
+手続きが終わり、部屋の準備もできています。/Registration is complete and the room is ready.|お客様の歩く速さに合わせます。/Match the guest’s walking pace.
+@2|15時/3 pm|17時/5 pm|22時/10 pm
+チェックインは14時からです。お客様は1時間後に来ます。何時ですか。/Check-in opens at 2 pm. The guest will come one hour later. What time is that?|14時の1時間後です。/It is one hour after 2 pm.
+夕食は18時です。1時間前に電話が欲しいと言われました。何時ですか。/Dinner is at 6 pm. The guest wants a call one hour before. When?|18時の1時間前です。/It is one hour before 6 pm.
+大浴場は23時に閉まります。最後の入場は1時間前です。何時ですか。/The bath closes at 11 pm. Last entry is one hour before. When?|23時の1時間前です。/It is one hour before 11 pm.
+@3|ベルスタッフ/Bell staff|ハウスキーパー/Housekeeper|コンシェルジュ/Concierge
+ホテルで荷物を持ち、お客様を部屋まで案内する人は？/Who carries bags and shows hotel guests to their rooms?|荷物の数も確認します。/They also check the number of bags.
+使ったシーツを替え、浴室を掃除する人は？/Who changes used sheets and cleans the bathroom?|部屋をきれいに整えます。/They prepare the room.
+人気のレストランの予約や観光の計画を手伝う人は？/Who helps book popular restaurants and plan sightseeing?|お客様の希望に合わせて提案します。/They suggest options to suit the guest.
+@3|ドアの前で部屋番号を確認する/Check the room number at the door|ノックして名乗る/Knock and say who you are|許可を得てから入る/Enter only with permission
+飲み物を運んで客室に着きました。ノックの前にすることは？/You arrive with drinks. What do you do before knocking?|違う部屋を訪ねる間違いを防ぎます。/It avoids calling at the wrong room.
+正しい部屋の前にいます。次にすることは？/You are at the correct room. What is next?|「ルームサービスです」と伝えます。/Say “room service”.
+中から「はい」と返事があり、ドアが開きました。次にすることは？/The guest answers and opens the door. What is next?|お客様の部屋に勝手に入りません。/Never enter a guest’s room without asking.
+@3|アメニティ/Amenities|ルームサービス/Room service|モーニングコール/Wake-up call
+部屋の歯ブラシやシャンプーなどを何といいますか。/What do you call the toothbrushes and shampoo in the room?|足りないときは追加で届けます。/Bring more if they run short.
+部屋で食事をしたいお客様に、料理を届けるサービスは？/Which service brings meals to guests in their rooms?|部屋番号と注文を復唱します。/Repeat back the room number and order.
+朝6時に電話で起こしてほしいお客様に合うサービスは？/Which service suits a guest who wants a call at 6 am?|日付、時刻、部屋番号を記録します。/Note the date, time and room number.
+@4|9,000円/¥9,000|10,500円/¥10,500|12,000円/¥12,000
+部屋は税込8,000円、飲み物は1,000円です。合計は？/The room is ¥8,000 with tax and drinks are ¥1,000. What is the total?|8,000＋1,000＝9,000です。/8,000 + 1,000 = 9,000.
+部屋は税込9,500円、駐車場は1,000円です。合計は？/The room is ¥9,500 with tax and parking is ¥1,000. What is the total?|9,500＋1,000＝10,500です。/9,500 + 1,000 = 10,500.
+1泊税込6,000円の部屋に2泊します。合計は？/A room costs ¥6,000 per night with tax. What do two nights cost?|6,000×2＝12,000です。/6,000 × 2 = 12,000.
+@4|クレジットカード/Credit card|現金/Cash|宿泊券/Accommodation voucher
+端末に差し込み、暗証番号やサインで払う方法は？/Which payment uses a terminal with a PIN or signature?|番号はお客様だけが入力します。/Only the guest enters the PIN.
+お札と硬貨で払い、お釣りを渡す方法は？/Which payment uses notes and coins, with change given?|受け取った金額を声に出して確認します。/Say aloud the amount you receive.
+決まった金額や泊数が書かれ、有効期限を確認する紙は？/Which paper states an amount or nights and needs an expiry check?|使える条件も確認します。/Check the conditions of use too.
+@4|請求内容を確認する/Check the bill items|領収書の宛名を聞く/Ask what name to put on the receipt|鍵を受け取る/Take back the key
+お客様が「このビールは飲んでいません」と言っています。/A guest says “I did not have this beer”.|伝票や注文の記録を調べます。/Look at the slip and order record.
+会社に出す領収書が欲しいと言われました。/A guest needs a receipt to give to their company.|会社名か個人名かを確認します。/Check whether it is a company or personal name.
+支払いが終わり、お客様が鍵を持ったまま帰ろうとしています。/Payment is done and the guest is leaving with the key.|お礼を言って鍵を返してもらいます。/Thank them and ask for the key.
+@4|領収書/Receipt|明細書/Itemized statement|引換札/Claim tag
+支払いを受けたことを証明する書類は？/Which document proves that payment was received?|金額、日付、受け取った側の名前を書きます。/It shows the amount, date and who received it.
+部屋代、食事代、税金を分けて書いた書類は？/Which document lists room, meals and tax separately?|会計の前にお客様に見せます。/Show it to the guest before payment.
+預けた荷物を受け取るときに出す札は？/What do guests show to collect stored luggage?|番号が同じか確認します。/Check that the numbers match.

@@ -1,0 +1,56 @@
+@11|人数を確認する/Check the party size|席へ案内する/Show them to the table|メニューを渡す/Hand over the menu
+お客様がレストランに入り、あいさつをしました。次にすることは？/Guests enter the restaurant and you greet them. What is next?|人数に合う席を選ぶためです。/It lets you choose the right table.
+「2名です」と聞き、空いている席があります。次にすることは？/They say “two people” and a table is free. What is next?|お客様の前を歩いて案内します。/Walk ahead to guide them.
+お客様が椅子に座りました。次にすることは？/The guests have sat down. What is next?|料理が選べるように開いて渡します。/Open it so they can choose.
+@11|予約席/Reserved table|禁煙席/Non-smoking table|個室/Private room
+名前の札を置き、来る前に準備しておく席は？/Which table has a name card and is prepared in advance?|予約の時刻より前に整えます。/Set it before the booked time.
+たばこの煙が苦手なお客様に案内する席は？/Which table suits a guest who dislikes tobacco smoke?|煙が来ない場所を選びます。/Choose a place free of smoke.
+他のお客様と離れて、静かに会議をしながら食べたい場合は？/What suits guests who want a quiet meeting over a meal, away from others?|周りに話が聞こえにくい場所です。/Others are unlikely to overhear.
+@11|注文を復唱する/Repeat the order|追加の注文を聞く/Ask about more orders|会計の伝票を渡す/Give them the bill
+お客様が料理を5品注文しました。調理場に伝える前にすることは？/A guest orders five dishes. What do you do before telling the kitchen?|数と品名の間違いを防ぎます。/It prevents mistakes in items and numbers.
+お客様のグラスが空になりそうです。声をかける内容は？/A guest’s glass is nearly empty. What do you ask?|食事の邪魔をしない時に聞きます。/Ask when it will not disturb the meal.
+食事が終わり、お客様が「お会計をお願いします」と言いました。/The meal is over and the guest asks to pay.|金額の面を伏せて渡すこともあります。/It may be placed face down.
+@11|トレー/Tray|おしぼり/Hand towel|コースター/Coaster
+グラスをいくつか安全に運ぶために使う物は？/What do you use to carry several glasses safely?|重い物を中央に置きます。/Put heavy items in the centre.
+席に着いたお客様が、手をふくために渡す物は？/What do you give seated guests to clean their hands?|温かい物や冷たい物を季節で選びます。/Choose hot or cold by season.
+冷たいグラスの水滴でテーブルが濡れないように敷く物は？/What goes under a cold glass to keep the table dry?|グラスの下に置きます。/Place it under the glass.
+@11|お皿をお下げしてもよろしいですか/May I take your plate?|お熱いのでお気をつけください/Please be careful, it is hot|お飲み物はいかがですか/Would you like something to drink?
+お客様が食べ終わったように見えます。何と言いますか。/A guest seems to have finished eating. What do you say?|確認しないで下げてはいけません。/Never clear without asking.
+鉄板の上で焼けている肉を出します。何と言いますか。/You serve meat sizzling on a hot plate. What do you say?|やけどを防ぐために知らせます。/It warns them to avoid burns.
+料理の注文は終わり、飲み物はまだです。何と言いますか。/Food is ordered but not drinks. What do you say?|料理に合う物を勧めることもできます。/You can suggest something to match the food.
+@12|ご飯/Rice|汁物/Soup|主菜/Main dish
+和食の配膳です。お客様から見て左手前に置く物は？/In Japanese table setting, what goes at the front left?|日本ではご飯を左に置きます。/In Japan rice goes on the left.
+和食の配膳です。お客様から見て右手前に置く物は？/In Japanese table setting, what goes at the front right?|みそ汁などのわんを置きます。/A bowl such as miso soup goes here.
+和食の配膳です。焼き魚などを右奥に置きます。この料理は？/Grilled fish goes at the back right. What is this dish called?|食事の中心になるおかずです。/It is the central dish of the meal.
+@12|先付/Appetizer in kaiseki|お造り/Sashimi|水菓子/Fruit dessert
+会席料理で、最初に出る小さい料理は？/Which small dish comes first in a kaiseki dinner?|食事の始まりに出します。/It opens the meal.
+会席料理で、新鮮な魚を生で切って出す料理は？/Which kaiseki dish is fresh fish served raw in slices?|しょう油とわさびを添えます。/It comes with soy sauce and wasabi.
+会席料理で、食事の最後に出る果物などは？/What fruit or sweet ends a kaiseki dinner?|昔は果物を「菓子」と呼びました。/Fruit was once called “kashi”.
+@12|オードブル/Hors d’oeuvre|スープ/Soup course|デザート/Dessert course
+洋食のコースで、一番初めに出る軽い料理は？/Which light dish comes first in a Western course?|食欲を出すための前菜です。/It is a starter to build appetite.
+洋食のコースで、前菜の後、魚料理の前に出るのは？/What comes after the starter and before the fish?|丸いスプーンを使うことが多いです。/A round spoon is often used.
+洋食のコースで、肉料理の後に出る甘い物は？/Which sweet course follows the meat?|小さいフォークやスプーンを使います。/Small forks or spoons are used.
+@12|箸/Chopsticks|ナプキン/Napkin|箸置き/Chopstick rest
+和食で、先を左に向けて手前に横に置く物は？/In a Japanese setting, what lies sideways in front with tips to the left?|右手で取りやすい向きです。/It is easy to pick up with the right hand.
+洋食で、ひざの上に広げて服を汚さないようにする物は？/At a Western meal, what is spread on the lap to protect clothes?|席を立つときは椅子に置きます。/Guests leave it on the chair when they get up.
+使っていない箸の先を置く小さい道具は？/Which small item holds the tips of unused chopsticks?|箸の先がテーブルに付きません。/It keeps the tips off the table.
+@13|卵/Egg|乳/Milk|小麦/Wheat
+マヨネーズに含まれる主なアレルギーの原因は？/What is the main allergen in mayonnaise?|油、酢と一緒に作ります。/It is made with oil and vinegar.
+チーズやバターに含まれるアレルギーの原因は？/Which allergen is in cheese and butter?|牛乳から作られます。/They are made from cow’s milk.
+うどんやパンに含まれる主なアレルギーの原因は？/What is the main allergen in udon and bread?|しょう油にも使われることがあります。/It is often used in soy sauce too.
+@13|えび・かに/Shrimp and crab|落花生/Peanut|そば/Buckwheat
+甲殻類アレルギーのお客様に出してはいけない物は？/What must not be served to a guest with a crustacean allergy?|だしに入っていないかも確認します。/Check the stock too.
+ピーナッツアレルギーのお客様が避ける物は？/What does a guest with a peanut allergy avoid?|菓子やソースに入ることがあります。/It can be in sweets and sauces.
+ざるそばの麺に使われるアレルギーの原因は？/Which allergen is in zaru soba noodles?|同じ湯でゆでたうどんにも注意します。/Take care with udon boiled in the same water.
+@13|ベジタリアン/Vegetarian|ハラール/Halal|グルテンフリー/Gluten-free
+肉や魚を食べず、野菜を中心に食べる人の食事は？/Which diet avoids meat and fish and centers on vegetables?|卵や乳を食べるかは人によって違います。/Whether they eat eggs or dairy varies.
+豚肉や酒を使わないなど、イスラム教の決まりに合う食事は？/Which food follows Islamic rules, such as no pork or alcohol?|調理の道具や調味料も確認します。/Check utensils and seasonings too.
+小麦などに含まれる成分を使わない食事は？/Which diet avoids a protein found in wheat?|パンや麺の材料を確認します。/Check the ingredients of bread and noodles.
+@13|加熱する/Heat it through|冷蔵庫に入れる/Put it in the refrigerator|捨てる/Throw it away
+鶏肉の中がまだ赤いです。出す前にすることは？/The chicken is still red inside. What do you do before serving?|中心まで十分に火を通します。/Cook it fully to the centre.
+生の魚が届きました。すぐに使いません。どうしますか。/Raw fish has arrived but you will not use it yet. What do you do?|低い温度で菌が増えるのを防ぎます。/Low temperatures slow bacteria.
+お客様の皿に残った料理があります。どうしますか。/There is food left on a guest’s plate. What do you do?|別のお客様に使ってはいけません。/It must never be served to someone else.
+@11|グラスを取り替える/Replace the glass|こぼれた物をふく/Wipe up the spill|新しいフォークを渡す/Bring a new fork
+グラスの縁が少し欠けています。/The rim of a glass is slightly chipped.|口を切る危険があります。/It could cut someone’s mouth.
+お客様がジュースを倒し、テーブルが濡れました。/A guest knocks over juice and wets the table.|服が濡れていないかも聞きます。/Ask whether their clothes got wet.
+お客様がフォークを床に落としました。/A guest drops a fork on the floor.|落ちた物はそのまま使いません。/Dropped items are not reused as they are.

@@ -21,3 +21,18 @@ Next quality task is a bilingual instructor review of contextual readings, reali
 ## Home page link • 2026-12-27
 
 Added an "All fields" link above the header (index.html, style.css). It points to https://sampurna321.github.io/, the new home page in the sibling folder ホーム. node test.js and python verify.py passed. The home page is live and this link is published with this commit.
+
+## Ten open mock exams and new design • 2026-12-27
+
+Done and published on 2026-12-27 after the user approved. Ask the user before pushing later changes.
+
+- 252 new mock questions in exams/c1–c6 (84 groups). With the first 108 they make 10 fixed exams of 36 without repeats. Old question IDs are unchanged.
+- Mock exams and all 14 lessons are open at any time.
+- Each day has three steps: Read, Words, Practice. The readings are in reading.txt (a story and eight notes per day, original text). Wrong answers link back to the reading.
+- New engine and design in app.js, style.css, index.html, site.js, shared with 倉庫/1号. The look follows Japanese station signs.
+- The user asked for the same pattern in every sector. The pattern is described in ホーム/README.md.
+- Old progress moves automatically (saved data now has v: 2). rotation.js was removed.
+- furigana.py and readings.txt now hold the readings that were inside build.py.
+- node test.js and python verify.py pass.
+
+Next step: a Japanese instructor should review wording and readings.

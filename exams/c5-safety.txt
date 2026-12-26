@@ -1,0 +1,56 @@
+@14|非常ベルを鳴らす/Sound the alarm|避難の方向を伝える/Tell guests which way to go|人数を確認する/Count the people
+廊下で煙を見つけました。建物の人に早く知らせる方法は？/You see smoke in the corridor. How do you quickly alert the building?|大声でも火事を知らせます。/Also shout to warn of fire.
+警報で部屋から出たお客様が、どこへ行くか分かりません。/Guests leave their rooms at the alarm but do not know where to go.|落ち着いた声で非常口を示します。/Show the exit in a calm voice.
+全員が建物の外の避難場所に着きました。次にすることは？/Everyone has reached the assembly area. What is next?|名簿と比べ、残っている人がいないか調べます。/Compare with the register to find anyone missing.
+@14|煙を吸わないように低くなる/Stay low to avoid smoke|机の下で頭を守る/Protect your head under a desk|海から離れて高い所へ行く/Leave the shore for higher ground
+火事の避難中、廊下に煙があります。どうしますか。/There is smoke in the corridor while you evacuate from a fire. What do you do?|口をハンカチなどで押さえます。/Cover your mouth with a cloth.
+地震で強く揺れています。どうしますか。/An earthquake is shaking hard. What do you do?|揺れている間は急いで外に出ません。/Do not rush outside during the shaking.
+海の近くの宿で津波警報が出ました。どうしますか。/A tsunami warning is issued at a seaside inn. What do you do?|車や荷物を取りに戻りません。/Do not go back for cars or bags.
+@14|119番/119|110番/110|フロントの内線/Front desk extension
+お客様が倒れて息をしていません。救急車を呼ぶ番号は？/A guest has collapsed and is not breathing. Which number calls an ambulance?|場所と様子を伝え、AEDも頼みます。/Give the location and condition, and ask for an AED.
+お客様の財布が盗まれ、警察を呼ぶ番号は？/A guest’s wallet was stolen. Which number calls the police?|盗難や事件のときに使います。/Use it for theft or crime.
+客室から、館内の係に水漏れを知らせる連絡先は？/From a guest room, whom do you contact about a water leak?|館内の設備の問題を担当者に伝えます。/They pass building problems to the right staff.
+@14|AED/AED|担架/Stretcher|救急箱/First-aid kit
+心臓が正しく動かない人に、電気で助ける機器は？/Which device uses electricity to help a heart that is not beating properly?|音声の案内に従って使います。/Follow its voice instructions.
+歩けない人を寝かせたまま運ぶ道具は？/What carries someone lying down who cannot walk?|複数の人で水平に運びます。/Several people carry it level.
+小さい切り傷に使う消毒やばんそうこうを入れた物は？/What holds antiseptic and plasters for small cuts?|使った物は補充します。/Refill anything you use.
+@14|マスターキーの管理/Master key control|宿泊者名簿の保管/Storing the guest register|防犯カメラの確認/Checking security cameras
+全部の部屋を開けられる鍵を、使った人と時刻を記録して守ることは？/What is recording who used the key that opens every room, and when?|なくすと全部の部屋が危険になります。/Losing it puts every room at risk.
+お客様の住所が書かれた記録を、鍵の付く棚に入れることは？/What is keeping records of guests’ addresses in a locked cabinet?|個人情報を外に出しません。/Personal data must not get out.
+夜中の入口に知らない人がいないか、映像で見ることは？/What is watching video for strangers at the entrance at night?|気になることは責任者に報告します。/Report concerns to the supervisor.
+@14|部屋番号を教えない/Do not give the room number|警備の担当者を呼ぶ/Call security|身分を確認する/Verify identity
+電話で「友達が泊まっている部屋は何番ですか」と聞かれました。/A caller asks “which room is my friend in?”|泊まっているかどうかも勝手に伝えません。/Do not even confirm they are staying.
+深夜、酔った人がロビーで大声を出し、注意しても止まりません。/Late at night a drunk person keeps shouting in the lobby.|一人で対応せず、安全を守ります。/Stay safe and do not handle it alone.
+「鍵をなくしたので部屋を開けて」と言われました。開ける前にすることは？/Someone says they lost their key and asks you to open the room. What do you do first?|宿泊者本人かどうか調べます。/Check that they really are the guest.
+@14|ノロウイルス/Norovirus|熱中症/Heat illness|食物アレルギー/Food allergy
+冬に多く、吐いた物から他の人に広がる病気は？/Which illness is common in winter and spreads from vomit?|手袋とマスクを着け、専用の薬で消毒します。/Wear gloves and a mask and disinfect properly.
+暑い日に外で働き、めまいがして倒れそうになる状態は？/Which condition causes dizziness and near collapse after working in heat?|涼しい場所で体を冷やします。/Cool the body somewhere cool.
+特定の物を食べた後、体が赤くなったり息が苦しくなったりする反応は？/Which reaction brings red skin or trouble breathing after certain foods?|息が苦しいときはすぐ119番です。/If breathing is hard, call 119 at once.
+@14|石けんで手を洗う/Wash hands with soap|窓を開ける/Open the windows|手すりを消毒する/Disinfect the handrails
+トイレ掃除の後、次の仕事の前にすることは？/What do you do after cleaning toilets and before the next task?|手に付いた菌を落とします。/It removes germs from your hands.
+会議室に人が多く、空気が悪くなりました。どうしますか。/A meeting room is crowded and stuffy. What do you do?|新しい空気に入れ替えます。/It brings in fresh air.
+多くの人が触る場所から病気が広がるのを防ぐ方法は？/How do you stop illness spreading from places many people touch?|決めた時間ごとにふきます。/Wipe them at set times.
+@14|ぬれた床の表示を置く/Put out a wet floor sign|電球を替える/Replace the bulb|じゅうたんを直す/Fix the carpet
+ロビーの床をモップでふいたばかりです。/You have just mopped the lobby floor.|乾くまで滑りやすいことを知らせます。/It warns that the floor is slippery until dry.
+階段の一部が暗くなっています。/Part of the stairs has become dark.|足元が見えないと転びます。/People fall when they cannot see their feet.
+廊下の敷物の端がめくれています。/The edge of the corridor carpet has curled up.|お客様がつまずく危険があります。/A guest could trip.
+@14|リネンの交換を減らす/Change linen less often|食品ロスを減らす/Reduce food waste|プラスチックを減らす/Reduce plastic
+連泊のお客様に、シーツをそのまま使うか聞くのは、何のためですか。/Why ask staying guests if they will keep the same sheets?|洗濯の水と電気を節約できます。/It saves water and power for washing.
+朝食の量を予約の人数に合わせて作るのは、何のためですか。/Why match breakfast quantities to the number of bookings?|余って捨てる料理を減らします。/Less food is left over and thrown away.
+木の歯ブラシや紙のストローを使うのは、何のためですか。/Why use wooden toothbrushes and paper straws?|海などのごみを減らします。/It cuts waste in places such as the sea.
+@14|定期点検/Regular inspection|修理の依頼/Repair request|使用中止の表示/Out-of-order sign
+毎月決まった日に、消火器やエレベーターを調べることは？/What is checking extinguishers and lifts on a set day each month?|問題が起きる前に見つけます。/It finds problems before they happen.
+部屋のテレビが壊れたので、専門の人に直してもらうことは？/A room’s TV broke. What is asking a specialist to fix it?|部屋番号と症状を伝えます。/Give the room number and the problem.
+壊れた自動販売機を、お客様が使わないようにする紙は？/What notice stops guests using a broken vending machine?|直るまで見える所に貼ります。/Keep it visible until it is fixed.
+@14|車いす用のトイレ/Wheelchair-accessible toilet|点字の案内/Braille signs|筆談ボード/Writing board
+広くて手すりがあり、車いすで入れる設備は？/Which facility is wide, has handrails and fits a wheelchair?|物置に使ってはいけません。/It must not be used for storage.
+目が見えない人が、指で触って読む物は？/What do blind people read by touch?|エレベーターのボタンにもあります。/It is also on lift buttons.
+耳が聞こえない人と、書いて話すための道具は？/What helps you communicate in writing with deaf guests?|フロントに置くと便利です。/It is useful to keep at reception.
+@14|喫煙場所を案内する/Show the smoking area|静かにするようお願いする/Ask them to be quiet|別の入浴方法を案内する/Suggest another way to bathe
+禁煙の廊下で、お客様がたばこを吸おうとしています。/A guest is about to smoke in a non-smoking corridor.|火災を防ぎ、他のお客様も守ります。/It prevents fire and protects others.
+夜11時に、廊下で話すグループの声が大きいです。/At 11 pm a group is talking loudly in the corridor.|丁寧な言葉で理由も伝えます。/Give the reason politely.
+宿の決まりで大浴場に入れないお客様が、入浴したいと言っています。/House rules keep a guest out of the public bath, but they want to bathe.|貸切風呂や部屋の風呂を紹介します。/Mention a private or in-room bath.
+@14|警察に届ける/Hand it to the police|持ち主に連絡する/Contact the owner|記録して保管する/Record and store it
+ロビーで、誰の物か分からない財布が見つかりました。館内で持ち主も分かりません。/A wallet of unknown ownership is found and no owner turns up in the hotel.|決まりに従って早く届けます。/Follow the rules and hand it in promptly.
+帰ったお客様の部屋に、名前入りの手帳がありました。連絡先も分かります。/A named notebook is left in a departed guest’s room and you have their contact.|勝手に送らず、方法を確認します。/Do not just send it; ask how to return it.
+お客様が「明日取りに行くので持っていてください」と言いました。忘れ物は？/A guest says “please keep it until tomorrow”. What do you do with the item?|日付、場所、品名を書きます。/Write the date, place and item.

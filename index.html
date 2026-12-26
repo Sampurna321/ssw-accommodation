@@ -1,35 +1,37 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="line-y">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Yado · 宿泊１号</title>
-    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Yado · 宿泊 1号 practice</title>
+    <meta name="description" content="14 lessons and 10 mock exams for the accommodation Specified Skilled Worker (i) test, in Japanese and English." />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=Figtree:wght@400;600;700;800&display=swap" />
+    <link rel="stylesheet" href="style.css?v=4" />
   </head>
   <body>
-    <a class="allfields" href="https://sampurna321.github.io/">← All fields</a>
+    <a class="skip" href="#main">Skip to the page</a>
     <header>
-      <div class="wrap bar">
-        <button class="logo" data-go="home">
-          <svg viewBox="0 0 48 48" width="40" aria-hidden="true">
-            <rect width="48" height="48" rx="13" fill="#126453" />
-            <circle fill="#ffc076" cx="24" cy="12" r="5" />
-            <path
-              fill="#fff7de"
-              d="M5 23Q17 20 24 13Q31 20 43 23L38 25H10ZM11 27H37V30H35V38H30V30H26V38H22V30H18V38H13V30H11Z"
-            /></svg
-          >Yado
-        </button>
-        <nav></nav>
-        <div id="tools"></div>
+      <div class="wrap top">
+        <a class="all" href="https://sampurna321.github.io/">← All fields</a>
+        <a class="brand" href="#"><i>Y</i><span>Yado<small><span lang="ja">宿泊</span> Accommodation</small></span></a>
+        <nav aria-label="Pages"></nav>
+        <div class="tools">
+          <button type="button" data-set="ruby" lang="ja" aria-label="ふりがな, reading help" aria-pressed="true">ふりがな</button>
+          <button type="button" data-set="en" aria-pressed="true">English</button>
+        </div>
       </div>
     </header>
-    <main class="wrap" id="main"></main>
-    <footer class="wrap">
-      Yado · 特定技能１号 宿泊　 /　Independent practice · Progress saves in
-      this browser.
-      <details>
-        <summary>Exam & study sources</summary>
+    <main class="wrap" id="main" tabindex="-1">
+      <noscript>Please turn on JavaScript to use this course.</noscript>
+    </main>
+    <footer>
+      <div class="wrap">
+        <p>Free, independent practice for the <span lang="ja">特定技能1号</span> test. Your progress is saved in this browser.</p>
+        <details><summary>Sources</summary>
         2024 学習用テキスト（宿泊分野）pp. 5–75 · Original practice questions.
         <a href="https://caipt.or.jp/tokuteiginou/">Exam center</a> ·
         <a href="https://www.prometric-jp.com/ssw/test_list/archives/12"
@@ -43,11 +45,11 @@
         <a
           href="https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000130600_00001.html"
           >Passport guidance</a
-        >
-      </details>
+        ></details>
+      </div>
     </footer>
-    <script src="data.js?v=2"></script>
-    <script src="rotation.js"></script>
-    <script src="app.js?v=2"></script>
+    <script src="data.js?v=4"></script>
+    <script src="site.js?v=4"></script>
+    <script src="app.js?v=4"></script>
   </body>
 </html>
