@@ -1,3 +1,3 @@
 # Active context • 2026-12-26
 
-Initial course completed and deployed. See HANDOFF.md and README.md. The site is a single static page with independent English and furigana switches, searchable vocabulary, flashcards, mistake review, sequential days and mock. Next quality check is instructor review. Student progress belongs to one browser.
+Expanded course deployed via main on GitHub Pages. See README.md for the 15 days and page ranges. The 360 study questions and 108 mock questions are independent. Existing users can repeat any finished day to see the new questions. Saved unfinished daily runs are extended in place. Keep the score history and IDs intact in future work. Next suggested task is human review of contextual readings and scenario difficulty.
