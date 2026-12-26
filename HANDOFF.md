@@ -17,3 +17,7 @@ Completed 360 daily questions (207 workplace or knowledge, 153 meaning checks) w
 Content additions are in cases.txt, definitions.txt, exams.txt and course.txt. See memory-bank/systemPatterns.md before adding items. app.js, rotation.js, index.html, build.py and data.js implement the expansion. node test.js passed 400 cycles. python verify.py checked progress migration, missed items, mock resume, score history, timeout, and a full mobile-size course. Do not assume a later perfect exam clears previous misses because the papers differ.
 
 Next quality task is a bilingual instructor review of contextual readings, realistic distractors and source scope. No third-party validation yet. Keep the PDF private.
+
+## Home page link • 2026-12-27
+
+Added an "All fields" link above the header (index.html, style.css). It points to https://sampurna321.github.io/, the new home page in the sibling folder ホーム. node test.js and python verify.py passed. The home page is live and this link is published with this commit.

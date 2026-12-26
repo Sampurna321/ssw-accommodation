@@ -42,6 +42,22 @@ button:not(:disabled):hover {
   width: min(100% - 48px, 1000px);
   margin: auto;
 }
+.allfields {
+  display: block;
+  padding: 11px 24px;
+  background: #104e41;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.allfields:hover {
+  text-decoration: underline;
+}
+.allfields:focus-visible {
+  outline: 3px solid #de863d;
+  outline-offset: -3px;
+}
 header {
   background: white;
   border-bottom: 1px solid var(--line);
